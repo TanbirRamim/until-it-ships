@@ -1,0 +1,10 @@
+{
+  "name": "until-it-ships",
+  "description": "Look up known open issues in Claude Code, Codex, Gemini CLI, opencode and Copilot CLI, and the community workarounds linked in them.",
+  "version": "0.1.0",
+  "author": { "name": "Tanbir Ramim", "url": "https://github.com/TanbirRamim" },
+  "homepage": "https://tanbirramim.github.io/until-it-ships/",
+  "repository": "https://github.com/TanbirRamim/until-it-ships",
+  "license": "MIT",
+  "keywords": ["claude-code", "codex", "gemini-cli", "workarounds", "issues"]
+}

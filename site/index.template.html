@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>until-it-ships: most-wanted fixes for AI coding agents</title>
+<meta name="description" content="The most-upvoted open issues in Claude Code, Codex, Gemini CLI, opencode and Copilot CLI, and the community tools that cover them until the vendor ships a fix. Updated daily.">
+<meta property="og:title" content="until-it-ships">
+<meta property="og:description" content="Most-wanted fixes for AI coding agents, and the community tools that cover them today.">
+<meta property="og:image" content="https://raw.githubusercontent.com/TanbirRamim/until-it-ships/main/assets/top.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231d1d1b'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='%23fbfaf8' stroke-width='3.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#fbfaf8; --panel:#ffffff; --ink:#1d1d1b; --mute:#6b6a66; --faint:#8d8c87;
+  --line:#e7e5e0; --hover:#f4f3ef; --accent:#b4532a; --focus:#2f6feb;
+  --chip:#f1efea; --ok:#2f7a3e; --no:#9a3b2f;
+  --c-claude-code:#d97757; --c-codex:#3b82f6; --c-gemini-cli:#16a34a; --c-opencode:#a855f7; --c-copilot-cli:#64748b;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#141518; --panel:#1b1c20; --ink:#ecebe7; --mute:#a3a29c; --faint:#83827d;
+  --line:#2b2c31; --hover:#222328; --accent:#e58a5f; --focus:#6ea0ff; --chip:#25262b; --ok:#6cc27f; --no:#e08a7d;
+  color-scheme:dark;
+}}
+:root[data-theme="dark"]{
+  --bg:#141518; --panel:#1b1c20; --ink:#ecebe7; --mute:#a3a29c; --faint:#83827d;
+  --line:#2b2c31; --hover:#222328; --accent:#e58a5f; --focus:#6ea0ff; --chip:#25262b; --ok:#6cc27f; --no:#e08a7d;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 ui-sans-serif,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-variant-numeric:tabular-nums}
+::selection{background:color-mix(in srgb,var(--accent) 28%,transparent)}
+a{color:inherit;text-underline-offset:3px;text-decoration-color:color-mix(in srgb,currentColor 35%,transparent)}
+a:hover{text-decoration-color:currentColor}
+:focus-visible{outline:2px solid var(--focus);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header.wrap{padding-block:40px 22px}
+h1{font-size:26px;line-height:1.2;letter-spacing:-0.02em;margin:0 0 8px;font-weight:700}
+.lede{color:var(--mute);margin:0;max-width:70ch;font-size:15px}
+.lede b{color:var(--ink);font-weight:600}
+.meta{margin-top:14px;color:var(--faint);font-size:13px;display:flex;gap:16px;flex-wrap:wrap}
+.meta a{color:var(--mute)}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:saturate(1.4) blur(8px);border-bottom:1px solid var(--line);padding:12px 0}
+.controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.search{flex:1 1 260px;position:relative}
+.search input{width:100%;font:inherit;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:8px 12px 8px 34px}
+.search input::placeholder{color:var(--faint)}
+.search svg{position:absolute;left:11px;top:50%;transform:translateY(-50%);color:var(--faint)}
+.seg{display:inline-flex;background:var(--chip);border-radius:8px;padding:3px;gap:2px;flex-wrap:wrap}
+.seg button{font:inherit;font-size:13px;border:0;background:transparent;color:var(--mute);padding:5px 10px;border-radius:6px;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.seg button:hover{color:var(--ink)}
+.seg button[aria-pressed="true"]{background:var(--panel);color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.08),0 0 0 1px var(--line)}
+.dot{width:8px;height:8px;border-radius:2px;display:inline-block;flex:none}
+.count{color:var(--faint);font-size:12px}
+main.wrap{padding-block:8px 64px}
+.summary{color:var(--mute);font-size:13px;padding:14px 0 6px}
+ol.list{list-style:none;margin:0;padding:0}
+li.row{border-bottom:1px solid var(--line)}
+.head{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:14px;align-items:start;padding:13px 6px;cursor:pointer;border-radius:8px}
+.head:hover{background:var(--hover)}
+.votes{font-weight:650;font-size:15px;text-align:right;padding-top:1px}
+.votes small{display:block;font-weight:400;font-size:11px;color:var(--faint)}
+.title{font-weight:550;line-height:1.4;overflow-wrap:anywhere}
+.title a{text-decoration:none}
+.title a:hover{text-decoration:underline}
+.sub{margin-top:4px;font-size:12.5px;color:var(--mute);display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.agent{display:inline-flex;align-items:center;gap:6px}
+.pill{font-size:12px;padding:2px 8px;border-radius:999px;background:var(--chip);color:var(--mute);white-space:nowrap}
+.pill.ok{color:var(--ok)}
+.pill.no{color:var(--no)}
+.chev{color:var(--faint);transition:transform .2s cubic-bezier(.2,.8,.2,1);margin-top:3px}
+li[open] .chev{transform:rotate(90deg)}
+.fixes{display:none;padding:0 6px 16px 84px}
+li[open] .fixes{display:block}
+.fix{display:grid;grid-template-columns:1fr auto;gap:4px 16px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--panel);margin-top:8px}
+.fix .n{font-weight:600}
+.fix .d{grid-column:1/-1;color:var(--mute);font-size:13px}
+.fix .f{grid-column:1/-1;font-size:12px;color:var(--faint);display:flex;gap:12px;flex-wrap:wrap}
+.fix .s{font-size:13px;color:var(--mute);white-space:nowrap}
+.empty-fix{color:var(--mute);font-size:13px;padding:6px 0}
+.note{font-size:13px;color:var(--mute);border:1px solid var(--line);border-radius:8px;padding:8px 12px;margin-top:8px;background:var(--panel)}
+.warn{font-size:12px;color:var(--faint);margin-top:10px}
+.empty{padding:48px 0;text-align:center;color:var(--mute)}
+footer.wrap{border-top:1px solid var(--line);padding-block:22px 40px;color:var(--faint);font-size:13px}
+footer p{margin:4px 0;max-width:80ch}
+@media (max-width:640px){
+  .head{grid-template-columns:44px minmax(0,1fr) 14px;gap:10px}
+  .wrap{padding-inline:16px}
+  .search{flex-basis:100%}
+  .fixes{padding-left:6px}
+  h1{font-size:22px}
+}
+@media (prefers-reduced-motion:reduce){.chev{transition:none}}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <h1>until-it-ships</h1>
+  <p class="lede">The most-upvoted open issues in AI coding agents, and the <b>community tools people linked in those threads</b> that cover them today. When the vendor ships the fix, the issue moves to <b>Shipped</b>, so you know you can drop the workaround.</p>
+  <div class="meta"><span id="updated"></span><a href="https://github.com/TanbirRamim/until-it-ships">GitHub</a><a href="https://github.com/TanbirRamim/until-it-ships#add-a-fix">Add a fix</a><a href="https://github.com/TanbirRamim/until-it-ships#use-it-from-your-agent">Use it from your agent</a></div>
+</header>
+<div class="bar"><div class="wrap controls">
+  <label class="search"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Search issues and fixes, e.g. undo, copy, permissions" aria-label="Search issues and fixes" autocomplete="off"></label>
+  <div class="seg" id="agents" role="group" aria-label="Agent"></div>
+  <div class="seg" id="views" role="group" aria-label="View"></div>
+</div></div>
+<main class="wrap">
+  <div class="summary" id="summary" aria-live="polite"></div>
+  <ol class="list" id="list"></ol>
+</main>
+<footer class="wrap">
+  <p>Fixes are found automatically in the issue threads and listed with their stars, last commit and whether their author posted them. They are <b>not tested or endorsed</b> here. Read a tool's code before you install it, especially anything that runs as a hook or touches your credentials.</p>
+  <p>Rebuilt every day from the GitHub API. MIT licensed. Made by <a href="https://github.com/TanbirRamim">Tanbir Ramim</a>.</p>
+</footer>
+<script id="data" type="application/json">/*__DATA__*/null</script>
+<script>
+(() => {
+  const DATA = JSON.parse(document.getElementById('data').textContent);
+  const $ = (s) => document.querySelector(s);
+  const esc = (s) => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const fmt = (n) => n == null ? '' : n.toLocaleString('en-US');
+  const now = new Date(DATA.generated_at);
+  const age = (iso) => { const d = Math.max(0, Math.round((now - new Date(iso)) / 864e5)); return d < 31 ? d + ' d' : d < 365 ? Math.floor(d / 30) + ' mo' : (d / 365).toFixed(1) + ' yr'; };
+  const visible = (fixes) => (fixes || []).filter(f => !f.wide_promo);
+
+  const rows = [];
+  for (const a of DATA.agents) {
+    for (const i of a.issues) rows.push({ ...i, agent: a, view: 'open' });
+    for (const i of a.shipped) rows.push({ ...i, agent: a, view: 'shipped', fixes: [] });
+    for (const i of a.declined) rows.push({ ...i, agent: a, view: 'declined' });
+  }
+  const params = new URLSearchParams(location.hash.slice(1));
+  const state = { agent: params.get('agent') || 'all', view: params.get('view') || 'open', q: params.get('q') || '' };
+  $('#q').value = state.q;
+  $('#updated').textContent = 'Updated ' + DATA.generated_at.slice(0, 10);
+
+  const VIEWS = [['open', 'Open'], ['nofix', 'No fix yet'], ['shipped', 'Shipped'], ['declined', 'Declined']];
+  function inView(r) {
+    if (state.view === 'nofix') return r.view === 'open' && !r.vendor_only && visible(r.fixes).length === 0;
+    return r.view === state.view;
+  }
+  function matches(r) {
+    if (state.agent !== 'all' && r.agent.id !== state.agent) return false;
+    if (!state.q) return true;
+    const hay = (r.title + ' ' + r.labels.join(' ') + ' ' + visible(r.fixes).map(f => f.name + ' ' + f.description).join(' ')).toLowerCase();
+    return state.q.toLowerCase().split(/\s+/).filter(Boolean).every(w => hay.includes(w));
+  }
+
+  function seg(el, items, key) {
+    el.innerHTML = items.map(([id, label, dot, n]) =>
+      `<button type="button" data-id="${esc(id)}" aria-pressed="${state[key] === id}">${dot ? `<span class="dot" style="background:var(--c-${esc(id)})"></span>` : ''}${esc(label)}${n != null ? ` <span class="count">${n}</span>` : ''}</button>`).join('');
+    el.onclick = (e) => { const b = e.target.closest('button'); if (!b) return; state[key] = b.dataset.id; render(); };
+  }
+
+  function fixHtml(f) {
+    const stars = f.stars == null ? 'gist' : '★ ' + fmt(f.stars);
+    const bits = [];
+    if (f.by_author) bits.push('posted by its author');
+    if (f.archived) bits.push('archived');
+    if (f.pushed_at) bits.push('last commit ' + age(f.pushed_at) + ' ago');
+    if (f.comment_url) bits.push(`<a href="${esc(f.comment_url)}">see the comment</a>`);
+    return `<div class="fix"><a class="n" href="${esc(f.url)}">${esc(f.key)}</a><span class="s">${stars}</span>${f.description ? `<div class="d">${esc(f.description)}</div>` : ''}<div class="f">${bits.map(b => `<span>${b}</span>`).join('')}</div></div>`;
+  }
+
+  function rowHtml(r, idx) {
+    const fx = visible(r.fixes);
+    let status;
+    if (r.view === 'shipped') status = `<span class="pill ok">shipped ${esc((r.closed_at || '').slice(0, 10))}</span>`;
+    else if (r.view === 'declined') status = `<span class="pill no">not planned</span>`;
+    else status = fx.length ? `<span class="pill">${fx.length} fix${fx.length > 1 ? 'es' : ''}</span>` : `<span class="pill">${r.vendor_only ? 'vendor only' : 'no fix yet'}</span>`;
+    let body = '';
+    if (r.note) body += `<div class="note">${esc(r.note)}</div>`;
+    if (r.view === 'shipped') body += `<div class="empty-fix">Closed as completed upstream. Check the <a href="https://github.com/${esc(r.agent.repo)}/releases">release notes</a>, update, and remove any workaround you installed for it.</div>`;
+    else if (fx.length) body += fx.map(fixHtml).join('') + `<div class="warn">Not tested here. Read the code before installing.</div>`;
+    else if (r.vendor_only) body += `<div class="empty-fix">This needs a change on the vendor's side (accounts, billing, policy or the hosted service), so no local tool can fix it. A 👍 on <a href="${esc(r.url)}">the issue</a> is the way to push it.</div>`;
+    else body += `<div class="empty-fix">Nobody has linked a tool in this thread yet. Built one? Post it in <a href="${esc(r.url)}">the issue</a> and it shows up here the next day.</div>`;
+    return `<li class="row" data-i="${idx}"><div class="head" role="button" tabindex="0" aria-expanded="false">
+      <div class="votes">${fmt(r.upvotes)}<small>votes</small></div>
+      <div><div class="title"><a href="${esc(r.url)}">${esc(r.title)}</a></div>
+      <div class="sub"><span class="agent"><span class="dot" style="background:var(--c-${esc(r.agent.id)})"></span>${esc(r.agent.name)} #${r.number}</span><span>open ${age(r.created_at)}</span><span>${fmt(r.comments)} comments</span>${status}</div></div>
+      <svg class="chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+    </div><div class="fixes">${body}</div></li>`;
+  }
+
+  function render() {
+    const base = rows.filter(inView);
+    const counts = Object.fromEntries(DATA.agents.map(a => [a.id, base.filter(r => r.agent.id === a.id).length]));
+    seg($('#agents'), [['all', 'All', false, base.length], ...DATA.agents.map(a => [a.id, a.name, true, counts[a.id]])], 'agent');
+    seg($('#views'), VIEWS.map(([id, l]) => [id, l]), 'view');
+    const list = base.filter(matches).sort((a, b) => b.upvotes - a.upvotes);
+    const votes = list.reduce((s, r) => s + r.upvotes, 0);
+    const label = { open: 'open issues', nofix: 'open issues with no fix yet', shipped: 'shipped recently', declined: 'closed as not planned' }[state.view];
+    $('#summary').textContent = `${list.length} ${label} · ${fmt(votes)} votes`;
+    $('#list').innerHTML = list.length ? list.map((r, i) => rowHtml(r, i)).join('') : `<li class="empty">Nothing matches. Try fewer words or another agent.</li>`;
+    const h = new URLSearchParams();
+    if (state.agent !== 'all') h.set('agent', state.agent);
+    if (state.view !== 'open') h.set('view', state.view);
+    if (state.q) h.set('q', state.q);
+    history.replaceState(null, '', h.toString() ? '#' + h : location.pathname);
+  }
+
+  function toggle(head) {
+    const li = head.closest('li');
+    const open = !li.hasAttribute('open');
+    li.toggleAttribute('open', open);
+    head.setAttribute('aria-expanded', open);
+  }
+  $('#list').addEventListener('click', (e) => { if (e.target.closest('a')) return; const h = e.target.closest('.head'); if (h) toggle(h); });
+  $('#list').addEventListener('keydown', (e) => { const h = e.target.closest('.head'); if (h && (e.key === 'Enter' || e.key === ' ') && e.target === h) { e.preventDefault(); toggle(h); } });
+  let t; $('#q').addEventListener('input', (e) => { clearTimeout(t); t = setTimeout(() => { state.q = e.target.value.trim(); render(); }, 120); });
+  render();
+})();
+</script>
+</body>
+</html>

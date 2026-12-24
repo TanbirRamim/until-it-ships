@@ -1,0 +1,11 @@
+{
+  "name": "until-it-ships",
+  "owner": { "name": "Tanbir Ramim", "url": "https://github.com/TanbirRamim" },
+  "plugins": [
+    {
+      "name": "until-it-ships",
+      "source": "./",
+      "description": "Look up known open issues in AI coding agents and the community workarounds linked in them."
+    }
+  ]
+}

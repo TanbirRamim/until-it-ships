@@ -1,0 +1,34 @@
+{
+  "top_n": 30,
+  "min_upvotes": 25,
+  "shipped_window_days": 45,
+  "declined_window_days": 120,
+  "agents": [
+    {
+      "id": "claude-code",
+      "name": "Claude Code",
+      "repo": "anthropics/claude-code"
+    },
+    {
+      "id": "codex",
+      "name": "Codex",
+      "repo": "openai/codex"
+    },
+    {
+      "id": "gemini-cli",
+      "name": "Gemini CLI",
+      "repo": "google-gemini/gemini-cli",
+      "min_upvotes": 10
+    },
+    {
+      "id": "opencode",
+      "name": "opencode",
+      "repo": "anomalyco/opencode"
+    },
+    {
+      "id": "copilot-cli",
+      "name": "Copilot CLI",
+      "repo": "github/copilot-cli"
+    }
+  ]
+}

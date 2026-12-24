@@ -1,0 +1,178 @@
+{
+  "vendor_owners": [
+    "anthropics",
+    "openai",
+    "google-gemini",
+    "google",
+    "github",
+    "anomalyco",
+    "sst"
+  ],
+  "hide": [
+    "ACINQ/phoenixd",
+    "AETHERXGLOBAL/execsurface",
+    "Agents2AgentsAI/ata",
+    "Balistid/balistid-lab",
+    "BlockRunAI/ClawRouter",
+    "BlockRunAI/Franklin",
+    "CoinExams/CE_Lightning",
+    "Ducksss/codex",
+    "Jovancoding/Network-AI",
+    "Koroqe/claude-code-sdlc",
+    "Manamama/Puzzles_for_AIs",
+    "MartinCajiao/codex",
+    "NSPC911/dotfiles",
+    "ShunmeiCho/cc-clip",
+    "ZenulAbidin/stringbean",
+    "agentecode/agentecode",
+    "alibagheri1999/codex",
+    "atxtechbro/test-ink-flickering",
+    "bdcdo/codex",
+    "chjj/blessed",
+    "cognicore-dev/cognicore-env",
+    "contour-terminal/vt-extensions",
+    "cosmintrica/claude-bridge",
+    "cryptofuture/intentaiops",
+    "devkindhq/gemini-cli-assistants",
+    "drexthealpha/Knos",
+    "du82/nonograph",
+    "ejentum/ejentum-mcp",
+    "enola-labs/enola",
+    "farol-team/gnap",
+    "fernandoglatz/openai-compatible-proxy",
+    "futin/claude-agents-dashboard",
+    "garyfpga/codex-config",
+    "gist:45c95ebfb5a3a3bae84d8bebd662cc25",
+    "gist:cc69b63d3816c30ccfe4a7ecce2cb07f",
+    "grain-os/grain",
+    "grain-ww/grain",
+    "grnbtqdbyx-create/trace-to-skill",
+    "jianwei626130-sudo/connect-chinese-llm-global",
+    "kosumosuSpb/opencode-agentic-kit",
+    "m13v/ai-browser-profile",
+    "m13v/s4l",
+    "maratsultanov2/TreeAngleTap",
+    "markuman/pyrate",
+    "mediar-ai/fazm",
+    "mediar-ai/terminator",
+    "noxgle/llama_6GB",
+    "psumbera/codex",
+    "rcrsr/snoop",
+    "sravan27/context-os",
+    "superslop/slop-anything-lite",
+    "surfaceflinger/jew-guard",
+    "trythursday/thursday",
+    "xiaotonng/pikiloom",
+    "y0av/giverny"
+  ],
+  "issues": {
+    "anthropics/claude-code#18435": {
+      "hide": [
+        "yurukusa/cc-safe-setup",
+        "MankhongGarden/claude-code-multi-context-windows",
+        "ajithakdev/claude-desktop-rpm"
+      ]
+    },
+    "anthropics/claude-code#27302": {
+      "hide": [
+        "yurukusa/cc-safe-setup",
+        "MankhongGarden/claude-code-multi-context-windows",
+        "gist:d880ecc984af5d664f003daf85f956e3"
+      ]
+    },
+    "anthropics/claude-code#1455": {
+      "hide": [
+        "bysiber/cleardisk",
+        "MankhongGarden/claude-code-multi-context-windows",
+        "mcpware/cross-code-organizer"
+      ]
+    },
+    "anthropics/claude-code#17432": {
+      "hide": [
+        "Sagargupta16/claude-cost-optimizer"
+      ],
+      "vendor_only": true
+    },
+    "anthropics/claude-code#2511": {
+      "hide": [],
+      "vendor_only": true
+    },
+    "anthropics/claude-code#45596": {
+      "hide": [
+        "reallyunintented/buddys-bubble-captures",
+        "xezian/buddy-buddy"
+      ]
+    },
+    "openai/codex#3962": {
+      "hide": [
+        "regenrek/codex-1up"
+      ]
+    },
+    "openai/codex#11626": {
+      "hide": [
+        "fischerf/aar",
+        "fischerf/aar-extensions-registry"
+      ]
+    },
+    "openai/codex#8745": {
+      "hide": [
+        "allenanswerzq/llmcc",
+        "juehang/vscode-mcp-server"
+      ]
+    },
+    "anthropics/claude-code#34229": {
+      "vendor_only": true
+    },
+    "anthropics/claude-code#84862": {
+      "vendor_only": true
+    },
+    "anthropics/claude-code#47509": {
+      "vendor_only": true
+    },
+    "anthropics/claude-code#32733": {
+      "vendor_only": true
+    },
+    "openai/codex#58530": {
+      "vendor_only": true
+    },
+    "openai/codex#34035": {
+      "vendor_only": true
+    },
+    "openai/codex#68137": {
+      "vendor_only": true
+    },
+    "openai/codex#48237": {
+      "vendor_only": true
+    },
+    "openai/codex#4323": {
+      "vendor_only": true
+    },
+    "github/copilot-cli#223": {
+      "vendor_only": true
+    },
+    "github/copilot-cli#83": {
+      "vendor_only": true
+    },
+    "anomalyco/opencode#45278": {
+      "vendor_only": true
+    },
+    "anomalyco/opencode#59387": {
+      "vendor_only": true
+    },
+    "anomalyco/opencode#39847": {
+      "vendor_only": true
+    },
+    "anomalyco/opencode#63300": {
+      "vendor_only": true
+    },
+    "anomalyco/opencode#65419": {
+      "vendor_only": true
+    },
+    "google-gemini/gemini-cli#19532": {
+      "vendor_only": true
+    },
+    "google-gemini/gemini-cli#3132": {
+      "vendor_only": true
+    }
+  }
+}
