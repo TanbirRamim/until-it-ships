@@ -1,0 +1,352 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<title>until-it-ships: shipped</title>
+<subtitle>Upvoted issues in AI coding agents that were just closed as completed</subtitle>
+<link href="https://tanbirramim.github.io/until-it-ships/"/>
+<link rel="self" href="https://tanbirramim.github.io/until-it-ships/shipped.xml"/>
+<id>https://tanbirramim.github.io/until-it-ships/shipped.xml</id>
+<updated>2026-12-24T02:19:23Z</updated>
+<entry>
+<title>opencode: desktop/web: group sidebar sessions by project like Codex Projects view</title>
+<link href="https://github.com/anomalyco/opencode/issues/55446"/>
+<id>https://github.com/anomalyco/opencode/issues/55446</id>
+<updated>2026-12-22T13:18:00Z</updated>
+<summary>Closed as completed with 57 upvotes. Update opencode and remove any workaround you installed for it.</summary>
+</entry>
+<entry>
+<title>Claude Code: FEATURE: Multi-window support in Claude Code Desktop</title>
+<link href="https://github.com/anthropics/claude-code/issues/30154"/>
+<id>https://github.com/anthropics/claude-code/issues/30154</id>
+<updated>2026-12-20T06:32:20Z</updated>
+<summary>Closed as completed with 297 upvotes. Update Claude Code and remove any workaround you installed for it.</summary>
+</entry>
+<entry>
+<title>Codex: Windows floating pet remains click-through and cannot be dragged</title>
+<link href="https://github.com/openai/codex/issues/41465"/>
+<id>https://github.com/openai/codex/issues/41465</id>
+<updated>2026-12-19T23:21:05Z</updated>
+<summary>Closed as completed with 42 upvotes. Update Codex and remove any workaround you installed for it.</summary>
+</entry>
+<entry>
+<title>Codex: [Windows + WSL] Cannot create projects – AbsolutePathBuf deserialized without a base path</title>
+<link href="https://github.com/openai/codex/issues/41463"/>
+<id>https://github.com/openai/codex/issues/41463</id>
+<updated>2026-12-19T23:01:25Z</updated>
+<summary>Closed as completed with 34 upvotes. Update Codex and remove any workaround you installed for it.</summary>
+</entry>
+<entry>
+<title>Codex: [Windows][WSL][26.825.31414] Project creation and removal fail after switching Agent Environment to WSL</title>
+<link href="https://github.com/openai/codex/issues/41290"/>
+<id>https://github.com/openai/codex/issues/41290</id>
+<updated>2026-12-19T22:58:30Z</updated>
+<summary>Closed as completed with 54 upvotes. Update Codex and remove any workaround you installed for it.</summary>
+</entry>
+<entry>
+<title>Codex: App silently creates empty `~/Documents/Codex` folder on every launch</title>
+<link href="https://github.com/openai/codex/issues/20880"/>
+<id>https://github.com/openai/codex/issues/20880</id>
+<updated>2026-12-19T22:44:50Z</updated>
+<summary>Closed as completed with 52 upvotes. Update Codex and remove any workaround you installed for it.</summary>
+</entry>
+<entry>
+<title>Codex: Codex App: add default parent folder setting for Start from scratch projects</title>
+<link href="https://github.com/openai/codex/issues/19913"/>
+<id>https://github.com/openai/codex/issues/19913</id>
+<updated>2026-12-19T22:41:10Z</updated>
+<summary>Closed as completed with 45 upvotes. Update Codex and remove any workaround you installed for it.</summary>
+</entry>
+<entry>
+<title>Codex: Windows Codex app missing “\control other devices&quot;” tab in Settings &gt; Connections</title>
+<link href="https://github.com/openai/codex/issues/28919"/>
+<id>https://github.com/openai/codex/issues/28919</id>
+<updated>2026-12-19T21:56:11Z</updated>
+<summary>Closed as completed with 66 upvotes. Update Codex and remove any workaround you installed for it.</summary>
+</entry>
+<entry>
+<title>Codex: Support custom storage path for Codex Desktop Chats/projectless workspaces</title>
+<link href="https://github.com/openai/codex/issues/24534"/>
+<id>https://github.com/openai/codex/issues/24534</id>
+<updated>2026-12-19T20:00:03Z</updated>
+<summary>Closed as completed with 37 upvotes. Update Codex and remove any workaround you installed for it.</summary>
+</entry>
+<entry>
+<title>Codex: Feature Request:  [App] Make the &quot;Chats&quot; project directory configurable</title>
+<link href="https://github.com/openai/codex/issues/19909"/>
+<id>https://github.com/openai/codex/issues/19909</id>
+<updated>2026-12-19T19:56:50Z</updated>
+<summary>Closed as completed with 41 upvotes. Update Codex and remove any workaround you installed for it.</summary>
+</entry>
+<entry>
+<title>Codex: Mini’s global shortcut cannot be changed or disabled in Settings</title>
+<link href="https://github.com/openai/codex/issues/48756"/>
+<id>https://github.com/openai/codex/issues/48756</id>
+<updated>2026-12-19T19:49:15Z</updated>
+<summary>Closed as completed with 50 upvotes. Update Codex and remove any workaround you installed for it.</summary>
+</entry>
+<entry>
+<title>Codex: Codex App on Windows, when configured to use WSL, continues to reference the Windows-hosted config.toml</title>
+<link href="https://github.com/openai/codex/issues/13549"/>
+<id>https://github.com/openai/codex/issues/13549</id>
+<updated>2026-12-18T19:21:31Z</updated>
+<summary>Closed as completed with 37 upvotes. Update Codex and remove any workaround you installed for it.</summary>
+</entry>
+<entry>
+<title>opencode: [FEATURE]: Make App prompt action shortcuts configurable</title>
+<link href="https://github.com/anomalyco/opencode/issues/43088"/>
+<id>https://github.com/anomalyco/opencode/issues/43088</id>
+<updated>2026-12-18T18:05:55Z</updated>
+<summary>Closed as completed with 25 upvotes. Update opencode and remove any workaround you installed for it.</summary>
+</entry>
+<entry>
+<title>Claude Code: Please add keyboard shortcuts to the Desktop App to move between Chat, Cowork, Code and Conversations</title>
+<link href="https://github.com/anthropics/claude-code/issues/18818"/>
+<id>https://github.com/anthropics/claude-code/issues/18818</id>
+<updated>2026-12-10T11:20:46Z</updated>
+<summary>Closed as completed with 56 upvotes. Update Claude Code and remove any workaround you installed for it.</summary>
+</entry>
+<entry>
+<title>Claude Code: VSCode extension: add option to prevent panel from stealing focus</title>
+<link href="https://github.com/anthropics/claude-code/issues/32726"/>
+<id>https://github.com/anthropics/claude-code/issues/32726</id>
+<updated>2026-12-09T09:42:17Z</updated>
+<summary>Closed as completed with 62 upvotes. Update Claude Code and remove any workaround you installed for it.</summary>
+</entry>
+<entry>
+<title>opencode: [FEATURE]: Add Support for MCP Apps in the desktop app</title>
+<link href="https://github.com/anomalyco/opencode/issues/10884"/>
+<id>https://github.com/anomalyco/opencode/issues/10884</id>
+<updated>2026-12-08T16:16:34Z</updated>
+<summary>Closed as completed with 62 upvotes. Update opencode and remove any workaround you installed for it.</summary>
+</entry>
+<entry>
+<title>opencode: Feature Request: Add Zen balance API endpoint</title>
+<link href="https://github.com/anomalyco/opencode/issues/10448"/>
+<id>https://github.com/anomalyco/opencode/issues/10448</id>
+<updated>2026-12-07T12:13:54Z</updated>
+<summary>Closed as completed with 38 upvotes. Update opencode and remove any workaround you installed for it.</summary>
+</entry>
+<entry>
+<title>Claude Code: [FEATURE] User Interrupt Hook</title>
+<link href="https://github.com/anthropics/claude-code/issues/9516"/>
+<id>https://github.com/anthropics/claude-code/issues/9516</id>
+<updated>2026-12-05T19:09:01Z</updated>
+<summary>Closed as completed with 56 upvotes. Update Claude Code and remove any workaround you installed for it.</summary>
+</entry>
+<entry>
+<title>opencode: V2 TUI: add native Mermaid and LaTeX rendering</title>
+<link href="https://github.com/anomalyco/opencode/issues/40508"/>
+<id>https://github.com/anomalyco/opencode/issues/40508</id>
+<updated>2026-12-04T18:10:15Z</updated>
+<summary>Closed as completed with 28 upvotes. Update opencode and remove any workaround you installed for it.</summary>
+</entry>
+<entry>
+<title>Claude Code: [BUG] Edit preview/diff not showing in VSCode extension UI when confirming changes</title>
+<link href="https://github.com/anthropics/claude-code/issues/8660"/>
+<id>https://github.com/anthropics/claude-code/issues/8660</id>
+<updated>2026-12-04T13:52:59Z</updated>
+<summary>Closed as completed with 95 upvotes. Update Claude Code and remove any workaround you installed for it.</summary>
+</entry>
+<entry>
+<title>Claude Code: [FEATURE] VS Code Extension: Support queued message sending instead of interrupting current task</title>
+<link href="https://github.com/anthropics/claude-code/issues/30677"/>
+<id>https://github.com/anthropics/claude-code/issues/30677</id>
+<updated>2026-12-04T13:52:53Z</updated>
+<summary>Closed as completed with 77 upvotes. Update Claude Code and remove any workaround you installed for it.</summary>
+</entry>
+<entry>
+<title>Claude Code: [FEATURE] Allow Claude to Write/Update Project Files</title>
+<link href="https://github.com/anthropics/claude-code/issues/16550"/>
+<id>https://github.com/anthropics/claude-code/issues/16550</id>
+<updated>2026-11-29T18:24:46Z</updated>
+<summary>Closed as completed with 79 upvotes. Update Claude Code and remove any workaround you installed for it.</summary>
+</entry>
+<entry>
+<title>Claude Code: Claude Code cannot connect to GitHub&#x27;s remote MCP server using OAuth authentication</title>
+<link href="https://github.com/anthropics/claude-code/issues/3433"/>
+<id>https://github.com/anthropics/claude-code/issues/3433</id>
+<updated>2026-11-29T05:19:30Z</updated>
+<summary>Closed as completed with 144 upvotes. Update Claude Code and remove any workaround you installed for it.</summary>
+</entry>
+<entry>
+<title>Codex: 0.147.0 regression: Azure Responses rejects empty functions namespace description</title>
+<link href="https://github.com/openai/codex/issues/37380"/>
+<id>https://github.com/openai/codex/issues/37380</id>
+<updated>2026-11-28T23:44:55Z</updated>
+<summary>Closed as completed with 43 upvotes. Update Codex and remove any workaround you installed for it.</summary>
+</entry>
+<entry>
+<title>Claude Code: [BUG] Cowork (Windows): all Plan9 shares fail with &quot;Plan9 mount failed: invalid argument&quot; after Windows update KB5124008 (26200.9445) — uninstalling the KB fixes it</title>
+<link href="https://github.com/anthropics/claude-code/issues/92984"/>
+<id>https://github.com/anthropics/claude-code/issues/92984</id>
+<updated>2026-11-28T19:05:02Z</updated>
+<summary>Closed as completed with 58 upvotes. Update Claude Code and remove any workaround you installed for it.</summary>
+</entry>
+<entry>
+<title>Claude Code: [BUG] Resuming sessions only works from the directory in which they were started</title>
+<link href="https://github.com/anthropics/claude-code/issues/5768"/>
+<id>https://github.com/anthropics/claude-code/issues/5768</id>
+<updated>2026-11-28T19:01:50Z</updated>
+<summary>Closed as completed with 63 upvotes. Update Claude Code and remove any workaround you installed for it.</summary>
+</entry>
+<entry>
+<title>Claude Code: [FEATURE] Show active model and thinking mode indicators in the VS Code extension panel</title>
+<link href="https://github.com/anthropics/claude-code/issues/28986"/>
+<id>https://github.com/anthropics/claude-code/issues/28986</id>
+<updated>2026-11-28T19:01:29Z</updated>
+<summary>Closed as completed with 77 upvotes. Update Claude Code and remove any workaround you installed for it.</summary>
+</entry>
+<entry>
+<title>Claude Code: [FEATURE] LSP support for Ruby / Ruby on Rails</title>
+<link href="https://github.com/anthropics/claude-code/issues/14818"/>
+<id>https://github.com/anthropics/claude-code/issues/14818</id>
+<updated>2026-11-28T18:57:12Z</updated>
+<summary>Closed as completed with 62 upvotes. Update Claude Code and remove any workaround you installed for it.</summary>
+</entry>
+<entry>
+<title>Claude Code: [FEATURE] VS Code extension: Stream bash command output in real-time</title>
+<link href="https://github.com/anthropics/claude-code/issues/14280"/>
+<id>https://github.com/anthropics/claude-code/issues/14280</id>
+<updated>2026-11-28T18:56:39Z</updated>
+<summary>Closed as completed with 94 upvotes. Update Claude Code and remove any workaround you installed for it.</summary>
+</entry>
+<entry>
+<title>Claude Code: [FEATURE] Multi-account switching in Claude Mobile app without shared email</title>
+<link href="https://github.com/anthropics/claude-code/issues/36151"/>
+<id>https://github.com/anthropics/claude-code/issues/36151</id>
+<updated>2026-11-28T07:11:25Z</updated>
+<summary>Closed as completed with 787 upvotes. Update Claude Code and remove any workaround you installed for it.</summary>
+</entry>
+<entry>
+<title>Claude Code: Image Upload Exceeds Size Limit Causing Persistent API Request Failure</title>
+<link href="https://github.com/anthropics/claude-code/issues/2939"/>
+<id>https://github.com/anthropics/claude-code/issues/2939</id>
+<updated>2026-11-28T07:03:02Z</updated>
+<summary>Closed as completed with 63 upvotes. Update Claude Code and remove any workaround you installed for it.</summary>
+</entry>
+<entry>
+<title>Claude Code: Skills from marketplace plugins don&#x27;t appear in slash command autocomplete</title>
+<link href="https://github.com/anthropics/claude-code/issues/18949"/>
+<id>https://github.com/anthropics/claude-code/issues/18949</id>
+<updated>2026-11-28T07:02:43Z</updated>
+<summary>Closed as completed with 74 upvotes. Update Claude Code and remove any workaround you installed for it.</summary>
+</entry>
+<entry>
+<title>Claude Code: Add option to disable &#x27;Command contains quoted characters in flag names&#x27; warning</title>
+<link href="https://github.com/anthropics/claude-code/issues/27957"/>
+<id>https://github.com/anthropics/claude-code/issues/27957</id>
+<updated>2026-11-28T07:02:24Z</updated>
+<summary>Closed as completed with 74 upvotes. Update Claude Code and remove any workaround you installed for it.</summary>
+</entry>
+<entry>
+<title>opencode: [FEATURE]: TUI - Search for and find string in session buffer</title>
+<link href="https://github.com/anomalyco/opencode/issues/4714"/>
+<id>https://github.com/anomalyco/opencode/issues/4714</id>
+<updated>2026-11-27T11:30:48Z</updated>
+<summary>Closed as completed with 71 upvotes. Update opencode and remove any workaround you installed for it.</summary>
+</entry>
+<entry>
+<title>Claude Code: [FEATURE] Desktop app: option to make Enter insert a newline and Ctrl+Enter submit in the chat composer</title>
+<link href="https://github.com/anthropics/claude-code/issues/89673"/>
+<id>https://github.com/anthropics/claude-code/issues/89673</id>
+<updated>2026-11-27T10:11:48Z</updated>
+<summary>Closed as completed with 147 upvotes. Update Claude Code and remove any workaround you installed for it.</summary>
+</entry>
+<entry>
+<title>Codex: Persist side chats as child threads attached to the main thread</title>
+<link href="https://github.com/openai/codex/issues/26227"/>
+<id>https://github.com/openai/codex/issues/26227</id>
+<updated>2026-11-21T07:10:30Z</updated>
+<summary>Closed as completed with 48 upvotes. Update Codex and remove any workaround you installed for it.</summary>
+</entry>
+<entry>
+<title>Codex: Make command folding and output truncation in Codex CLI TUI configurable or disable-able</title>
+<link href="https://github.com/openai/codex/issues/4550"/>
+<id>https://github.com/openai/codex/issues/4550</id>
+<updated>2026-11-21T07:10:03Z</updated>
+<summary>Closed as completed with 56 upvotes. Update Codex and remove any workaround you installed for it.</summary>
+</entry>
+<entry>
+<title>Codex: Support multi-line status line</title>
+<link href="https://github.com/openai/codex/issues/21653"/>
+<id>https://github.com/openai/codex/issues/21653</id>
+<updated>2026-11-21T07:09:33Z</updated>
+<summary>Closed as completed with 109 upvotes. Update Codex and remove any workaround you installed for it.</summary>
+</entry>
+<entry>
+<title>Codex: Customizable status line</title>
+<link href="https://github.com/openai/codex/issues/17827"/>
+<id>https://github.com/openai/codex/issues/17827</id>
+<updated>2026-11-21T07:09:15Z</updated>
+<summary>Closed as completed with 221 upvotes. Update Codex and remove any workaround you installed for it.</summary>
+</entry>
+<entry>
+<title>Codex: Add way to hide tool calls/output in TUI</title>
+<link href="https://github.com/openai/codex/issues/18396"/>
+<id>https://github.com/openai/codex/issues/18396</id>
+<updated>2026-11-21T06:46:13Z</updated>
+<summary>Closed as completed with 64 upvotes. Update Codex and remove any workaround you installed for it.</summary>
+</entry>
+<entry>
+<title>Codex: Adding CLI Option to hide tool activity</title>
+<link href="https://github.com/openai/codex/issues/21252"/>
+<id>https://github.com/openai/codex/issues/21252</id>
+<updated>2026-11-21T06:45:50Z</updated>
+<summary>Closed as completed with 48 upvotes. Update Codex and remove any workaround you installed for it.</summary>
+</entry>
+<entry>
+<title>opencode: [FEATURE]: Base path / prefix routing support</title>
+<link href="https://github.com/anomalyco/opencode/issues/7624"/>
+<id>https://github.com/anomalyco/opencode/issues/7624</id>
+<updated>2026-11-20T07:36:18Z</updated>
+<summary>Closed as completed with 56 upvotes. Update opencode and remove any workaround you installed for it.</summary>
+</entry>
+<entry>
+<title>Codex: Undo / redo typing</title>
+<link href="https://github.com/openai/codex/issues/2379"/>
+<id>https://github.com/openai/codex/issues/2379</id>
+<updated>2026-11-17T02:35:21Z</updated>
+<summary>Closed as completed with 38 upvotes. Update Codex and remove any workaround you installed for it.</summary>
+</entry>
+<entry>
+<title>Codex: [Codex Desktop] Editing and resending a queued message triggers &quot;App-server queued follow-up no longer exists&quot;</title>
+<link href="https://github.com/openai/codex/issues/44781"/>
+<id>https://github.com/openai/codex/issues/44781</id>
+<updated>2026-11-16T18:45:07Z</updated>
+<summary>Closed as completed with 54 upvotes. Update Codex and remove any workaround you installed for it.</summary>
+</entry>
+<entry>
+<title>Claude Code: [Claude Desktop] Mermaid code blocks not rendered in Claude Code tab</title>
+<link href="https://github.com/anthropics/claude-code/issues/52517"/>
+<id>https://github.com/anthropics/claude-code/issues/52517</id>
+<updated>2026-11-13T21:31:35Z</updated>
+<summary>Closed as completed with 62 upvotes. Update Claude Code and remove any workaround you installed for it.</summary>
+</entry>
+<entry>
+<title>opencode: [FEATURE]: add Responses API support for Go service</title>
+<link href="https://github.com/anomalyco/opencode/issues/23655"/>
+<id>https://github.com/anomalyco/opencode/issues/23655</id>
+<updated>2026-11-12T20:42:04Z</updated>
+<summary>Closed as completed with 31 upvotes. Update opencode and remove any workaround you installed for it.</summary>
+</entry>
+<entry>
+<title>Codex: UI doesn&#x27;t start in VS Code extension 26.51021.22027</title>
+<link href="https://github.com/openai/codex/issues/56655"/>
+<id>https://github.com/openai/codex/issues/56655</id>
+<updated>2026-11-11T06:50:45Z</updated>
+<summary>Closed as completed with 86 upvotes. Update Codex and remove any workaround you installed for it.</summary>
+</entry>
+<entry>
+<title>opencode: GitHub Copilot Free/Student plans (Auto-only) show no models: add github-copilot/auto</title>
+<link href="https://github.com/anomalyco/opencode/issues/34644"/>
+<id>https://github.com/anomalyco/opencode/issues/34644</id>
+<updated>2026-11-10T15:41:39Z</updated>
+<summary>Closed as completed with 29 upvotes. Update opencode and remove any workaround you installed for it.</summary>
+</entry>
+<entry>
+<title>Claude Code: Feature request: a supported way to disable the agent_summary spinner (22.7% of requests, ~18% of weighted tokens in a subagent-heavy session)</title>
+<link href="https://github.com/anthropics/claude-code/issues/86879"/>
+<id>https://github.com/anthropics/claude-code/issues/86879</id>
+<updated>2026-11-09T18:04:53Z</updated>
+<summary>Closed as completed with 121 upvotes. Update Claude Code and remove any workaround you installed for it.</summary>
+</entry>
+</feed>

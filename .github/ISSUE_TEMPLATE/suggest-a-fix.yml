@@ -1,0 +1,29 @@
+name: Suggest a fix
+description: A tool that works around one of the listed issues, but isn't showing up.
+title: "Fix for <owner/repo#issue>: <tool>"
+labels: [fix]
+body:
+  - type: input
+    id: issue
+    attributes:
+      label: Which issue does it fix?
+      placeholder: https://github.com/anthropics/claude-code/issues/18170
+    validations:
+      required: true
+  - type: input
+    id: tool
+    attributes:
+      label: Link to the tool
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What it does, in a sentence or two
+  - type: checkboxes
+    id: author
+    attributes:
+      label: Disclosure
+      options:
+        - label: I wrote this tool

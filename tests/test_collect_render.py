@@ -159,6 +159,14 @@ class Render(unittest.TestCase):
         import xml.etree.ElementTree as ET
         ET.fromstring(render_svg(self.index))
 
+    def test_feed_is_wellformed_atom(self):
+        import xml.etree.ElementTree as ET
+        from uis.render import render_feed
+        root = ET.fromstring(render_feed(self.index))
+        entries = root.findall("{http://www.w3.org/2005/Atom}entry")
+        self.assertEqual(len(entries), 1)
+        self.assertIn("Shipped thing", entries[0].find("{http://www.w3.org/2005/Atom}title").text)
+
     def test_site_embeds_json_safely(self):
         self.index["agents"][0]["issues"][0]["title"] = "</script><b>x"
         out = render_site('<script id="data" type="application/json">/*__DATA__*/null</script>', self.index)

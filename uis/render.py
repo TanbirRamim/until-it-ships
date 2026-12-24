@@ -254,6 +254,35 @@ def render_site(template: str, index: dict) -> str:
     return template.replace("/*__DATA__*/null", data)
 
 
+def render_feed(index: dict) -> str:
+    """Atom feed of issues closed as completed: subscribe to know when to drop a workaround."""
+    items = sorted(((a, i) for a in index["agents"] for i in a["shipped"]),
+                   key=lambda x: x[1].get("closed_at") or "", reverse=True)
+    esc = html.escape
+    out = [
+        '<?xml version="1.0" encoding="utf-8"?>',
+        '<feed xmlns="http://www.w3.org/2005/Atom">',
+        "<title>until-it-ships: shipped</title>",
+        "<subtitle>Upvoted issues in AI coding agents that were just closed as completed</subtitle>",
+        f'<link href="{SITE_URL}"/>',
+        f'<link rel="self" href="{SITE_URL}shipped.xml"/>',
+        f"<id>{SITE_URL}shipped.xml</id>",
+        f"<updated>{index['generated_at']}</updated>",
+    ]
+    for a, i in items:
+        out += [
+            "<entry>",
+            f"<title>{esc(a['name'])}: {esc(i['title'])}</title>",
+            f'<link href="{esc(i["url"])}"/>',
+            f"<id>{esc(i['url'])}</id>",
+            f"<updated>{i.get('closed_at') or index['generated_at']}</updated>",
+            f"<summary>Closed as completed with {i['upvotes']} upvotes. Update {esc(a['name'])} and remove any workaround you installed for it.</summary>",
+            "</entry>",
+        ]
+    out.append("</feed>")
+    return "\n".join(out) + "\n"
+
+
 def write_all(root: Path, index: dict) -> None:
     (root / "assets").mkdir(exist_ok=True)
     (root / "assets" / "top.svg").write_text(render_svg(index))
@@ -263,5 +292,6 @@ def write_all(root: Path, index: dict) -> None:
     tpl = (root / "site" / "index.template.html").read_text()
     (root / "docs").mkdir(exist_ok=True)
     (root / "docs" / "index.html").write_text(render_site(tpl, index))
+    (root / "docs" / "shipped.xml").write_text(render_feed(index))
     (root / "data" / "lookup.json").write_text(
         json.dumps(compact_index(index), ensure_ascii=False, indent=1) + "\n")

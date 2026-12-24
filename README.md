@@ -24,7 +24,7 @@ This repo does the scrolling for you, every day:
 
 - **Ranked by 👍.** The open issues users want most, per agent.
 - **Fixes come from the threads.** Every repo or gist recommended in the comments, with its stars, last commit and whether its own author posted it.
-- **Shipped.** When an issue is closed as completed, it moves to *Shipped*, so you know you can update and drop the workaround.
+- **Shipped.** When an issue is closed as completed, it moves to *Shipped*, so you know you can update and drop the workaround. There's an [Atom feed](https://tanbirramim.github.io/until-it-ships/shipped.xml) for it.
 - **Declined.** When it is closed as *not planned*, the workaround is the only way, and the list says so.
 - **No fix yet.** The most-upvoted problems nobody has built anything for. If you're looking for something to build, start here.
 
@@ -207,7 +207,7 @@ The most-upvoted open issues where nobody has linked a tool. If you build one, p
 
 Fixes are picked up from the issue threads automatically. The best way to add yours is to **post it in the issue** with a sentence on what it does. It appears here after the next daily run.
 
-If a link was missed, or something listed is spam or unrelated, open a pull request against [`data/curated.json`](data/curated.json):
+Missed one? [Suggest a fix](https://github.com/TanbirRamim/until-it-ships/issues/new?template=suggest-a-fix.yml). Something listed is spam or unrelated? [Report it](https://github.com/TanbirRamim/until-it-ships/issues/new?template=report-noise.yml). Or open a pull request against [`data/curated.json`](data/curated.json):
 
 ```json
 {
@@ -216,6 +216,12 @@ If a link was missed, or something listed is spam or unrelated, open a pull requ
     "anthropics/claude-code#18170": { "pin": ["owner/the-fix"], "note": "One line of context." }
   }
 }
+```
+
+### Listed? Add the badge
+
+```markdown
+[![Listed on until-it-ships](https://img.shields.io/badge/listed%20on-until--it--ships-1d1d1b)](https://tanbirramim.github.io/until-it-ships/)
 ```
 
 ## How it works

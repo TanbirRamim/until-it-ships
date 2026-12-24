@@ -1,0 +1,16 @@
+name: Report a wrong or spammy entry
+description: Something listed as a fix that isn't one.
+title: "Noise: <owner/repo> on <owner/repo#issue>"
+labels: [noise]
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: Which entry?
+      placeholder: owner/repo listed under anthropics/claude-code#1234
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it doesn't belong
