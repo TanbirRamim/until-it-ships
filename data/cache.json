@@ -7787,7 +7787,7 @@
    "updated_at": "2026-12-14T17:28:27Z"
   },
   "anomalyco/opencode#59387": {
-   "comments": 511,
+   "comments": 512,
    "mentions": [
     {
      "by_author": true,
@@ -7803,7 +7803,7 @@
      "url": "https://github.com/kosumosuSpb/opencode-agentic-kit"
     }
    ],
-   "updated_at": "2026-12-24T00:18:55Z"
+   "updated_at": "2026-12-24T03:41:39Z"
   },
   "anomalyco/opencode#6096": {
    "comments": 21,
@@ -8772,7 +8772,7 @@
    "updated_at": "2026-12-22T05:44:58Z"
   },
   "anthropics/claude-code#18435": {
-   "comments": 285,
+   "comments": 286,
    "mentions": [
     {
      "by_author": false,
@@ -9257,7 +9257,7 @@
      "url": "https://github.com/bluebasher/claude-windows-multiprofile"
     }
    ],
-   "updated_at": "2026-12-22T23:45:39Z"
+   "updated_at": "2026-12-24T04:57:59Z"
   },
   "anthropics/claude-code#21151": {
    "comments": 135,
@@ -11436,7 +11436,7 @@
      "url": "https://github.com/Jovancoding/Network-AI"
     }
    ],
-   "updated_at": "2026-12-24T02:12:04Z"
+   "updated_at": "2026-12-24T06:15:23Z"
   },
   "google-gemini/gemini-cli#4556": {
    "comments": 28,
@@ -11872,9 +11872,9 @@
    "updated_at": "2026-12-06T03:06:46Z"
   },
   "openai/codex#20500": {
-   "comments": 37,
+   "comments": 38,
    "mentions": [],
-   "updated_at": "2026-12-23T12:29:12Z"
+   "updated_at": "2026-12-24T02:27:07Z"
   },
   "openai/codex#21073": {
    "comments": 26,

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T02:23:33Z",
+ "generated_at": "2026-12-24T06:24:43Z",
  "agents": [
   {
    "id": "claude-code",
@@ -10,8 +10,8 @@
      "number": 18435,
      "title": "[FEATURE] Add the ability to manage multiple Claude accounts within the Claude Desktop app with easy switching between profiles.",
      "url": "https://github.com/anthropics/claude-code/issues/18435",
-     "upvotes": 1255,
-     "comments": 285,
+     "upvotes": 1257,
+     "comments": 286,
      "created_at": "2026-01-15T22:31:59Z",
      "labels": [
       "enhancement",
@@ -3518,7 +3518,7 @@
      "title": "Feature request: support multiple named accounts per app/connector",
      "url": "https://github.com/openai/codex/issues/20500",
      "upvotes": 118,
-     "comments": 37,
+     "comments": 38,
      "created_at": "2026-04-30T21:08:30Z",
      "labels": [
       "enhancement",
@@ -3542,6 +3542,19 @@
      "vendor_only": true
     },
     {
+     "number": 14601,
+     "title": "Prevent Configuration Pollution: Separate `projects.xxxx.trusted_level` from `config.toml`",
+     "url": "https://github.com/openai/codex/issues/14601",
+     "upvotes": 99,
+     "comments": 20,
+     "created_at": "2026-03-13T15:21:44Z",
+     "labels": [
+      "enhancement",
+      "config"
+     ],
+     "fixes": []
+    },
+    {
      "number": 4323,
      "title": "Changelog for IDE Extension",
      "url": "https://github.com/openai/codex/issues/4323",
@@ -3554,19 +3567,6 @@
      ],
      "fixes": [],
      "vendor_only": true
-    },
-    {
-     "number": 14601,
-     "title": "Prevent Configuration Pollution: Separate `projects.xxxx.trusted_level` from `config.toml`",
-     "url": "https://github.com/openai/codex/issues/14601",
-     "upvotes": 98,
-     "comments": 20,
-     "created_at": "2026-03-13T15:21:44Z",
-     "labels": [
-      "enhancement",
-      "config"
-     ],
-     "fixes": []
     },
     {
      "number": 21073,
@@ -5250,7 +5250,7 @@
      "title": "Free tier issues: read this first, then post your report here",
      "url": "https://github.com/anomalyco/opencode/issues/59387",
      "upvotes": 37,
-     "comments": 511,
+     "comments": 512,
      "created_at": "2026-10-26T20:02:23Z",
      "labels": [
       "zen"

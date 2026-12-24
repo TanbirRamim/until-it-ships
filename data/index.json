@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T02:23:33Z",
+ "generated_at": "2026-12-24T06:24:43Z",
  "min_upvotes": 25,
  "shipped_window_days": 45,
  "declined_window_days": 120,
@@ -13,10 +13,10 @@
      "number": 18435,
      "title": "[FEATURE] Add the ability to manage multiple Claude accounts within the Claude Desktop app with easy switching between profiles.",
      "url": "https://github.com/anthropics/claude-code/issues/18435",
-     "upvotes": 1255,
-     "comments": 285,
+     "upvotes": 1257,
+     "comments": 286,
      "created_at": "2026-01-15T22:31:59Z",
-     "updated_at": "2026-12-22T23:45:39Z",
+     "updated_at": "2026-12-24T04:57:59Z",
      "closed_at": null,
      "state_reason": null,
      "labels": [
@@ -5483,9 +5483,9 @@
      "title": "Feature request: support multiple named accounts per app/connector",
      "url": "https://github.com/openai/codex/issues/20500",
      "upvotes": 118,
-     "comments": 37,
+     "comments": 38,
      "created_at": "2026-04-30T21:08:30Z",
-     "updated_at": "2026-12-23T12:29:12Z",
+     "updated_at": "2026-12-24T02:27:07Z",
      "closed_at": null,
      "state_reason": null,
      "labels": [
@@ -5516,6 +5516,24 @@
      "vendor_only": true
     },
     {
+     "number": 14601,
+     "title": "Prevent Configuration Pollution: Separate `projects.xxxx.trusted_level` from `config.toml`",
+     "url": "https://github.com/openai/codex/issues/14601",
+     "upvotes": 99,
+     "comments": 20,
+     "created_at": "2026-03-13T15:21:44Z",
+     "updated_at": "2026-12-20T07:58:54Z",
+     "closed_at": null,
+     "state_reason": null,
+     "labels": [
+      "enhancement",
+      "config"
+     ],
+     "fixes": [],
+     "note": null,
+     "vendor_only": false
+    },
+    {
      "number": 4323,
      "title": "Changelog for IDE Extension",
      "url": "https://github.com/openai/codex/issues/4323",
@@ -5532,24 +5550,6 @@
      "fixes": [],
      "note": null,
      "vendor_only": true
-    },
-    {
-     "number": 14601,
-     "title": "Prevent Configuration Pollution: Separate `projects.xxxx.trusted_level` from `config.toml`",
-     "url": "https://github.com/openai/codex/issues/14601",
-     "upvotes": 98,
-     "comments": 20,
-     "created_at": "2026-03-13T15:21:44Z",
-     "updated_at": "2026-12-20T07:58:54Z",
-     "closed_at": null,
-     "state_reason": null,
-     "labels": [
-      "enhancement",
-      "config"
-     ],
-     "fixes": [],
-     "note": null,
-     "vendor_only": false
     },
     {
      "number": 21073,
@@ -6459,7 +6459,7 @@
      "upvotes": 50,
      "comments": 46,
      "created_at": "2025-07-03T14:52:04Z",
-     "updated_at": "2026-12-24T02:12:04Z",
+     "updated_at": "2026-12-24T06:15:23Z",
      "closed_at": null,
      "state_reason": "reopened",
      "labels": [
@@ -7960,9 +7960,9 @@
      "title": "Free tier issues: read this first, then post your report here",
      "url": "https://github.com/anomalyco/opencode/issues/59387",
      "upvotes": 37,
-     "comments": 511,
+     "comments": 512,
      "created_at": "2026-10-26T20:02:23Z",
-     "updated_at": "2026-12-24T00:18:55Z",
+     "updated_at": "2026-12-24T03:41:39Z",
      "closed_at": null,
      "state_reason": null,
      "labels": [

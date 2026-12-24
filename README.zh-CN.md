@@ -46,13 +46,13 @@ npx skills add TanbirRamim/until-it-ships
 ## 列表
 
 <!-- BEGIN INDEX -->
-正在跟踪 5 个编程智能体的 **105** 个未解决问题，共 **20,750** 个 👍。其中 **56** 个至少有一个社区修复，**49** 个还没有。更新于 2026-12-24。
+正在跟踪 5 个编程智能体的 **105** 个未解决问题，共 **20,753** 个 👍。其中 **56** 个至少有一个社区修复，**49** 个还没有。更新于 2026-12-24。
 
 ### Claude Code: 呼声最高的未解决问题
 
 | 👍 | 问题 | 讨论串里的社区修复 |
 |---:|---|---|
-| 1,255 | [\[FEATURE\] Add the ability to manage multiple Claude accounts within the Claude Desktop ap…](https://github.com/anthropics/claude-code/issues/18435) <sub>已开放 11 个月</sub> | [claude-multi-desktop](https://github.com/jackson-cmd/claude-multi-desktop) ★743 · [claude-account-switcher](https://github.com/SnlperStripes/claude-account-switcher) ★103 · [claude-switch](https://github.com/SaschaHeyer/claude-switch) ★73 · +29 |
+| 1,257 | [\[FEATURE\] Add the ability to manage multiple Claude accounts within the Claude Desktop ap…](https://github.com/anthropics/claude-code/issues/18435) <sub>已开放 11 个月</sub> | [claude-multi-desktop](https://github.com/jackson-cmd/claude-multi-desktop) ★743 · [claude-account-switcher](https://github.com/SnlperStripes/claude-account-switcher) ★103 · [claude-switch](https://github.com/SaschaHeyer/claude-switch) ★73 · +29 |
 | 1,214 | [Bring Back Buddy — A Consolidated Plea from the Community](https://github.com/anthropics/claude-code/issues/45596) <sub>已开放 8 个月</sub> | [Buddi](https://github.com/talkvalue/Buddi) ★92 · [GlimmerYourBuddy](https://github.com/reallyunintented/GlimmerYourBuddy) ★6 · [urchin-tribute](https://github.com/HyverSynclare/urchin-tribute) ★0 |
 | 821 | [Bug Report: Privacy violation in User-Agent header](https://github.com/anthropics/claude-code/issues/107757) <sub>已开放 1 个月</sub> | [Baldanders](https://github.com/Nahuel990/Baldanders) ★27 · [aiproxy](https://github.com/cucooOnGithub/aiproxy) ★7 · [whoami-guard](https://github.com/ChrystianSchutz/whoami-guard) ★6 · +3 |
 | 818 | [\[BUG\] Phone verification](https://github.com/anthropics/claude-code/issues/34229) <sub>已开放 9 个月</sub> | _只有官方能解决_ |
@@ -197,7 +197,7 @@ npx skills add TanbirRamim/until-it-ships
 | 193 | Claude Code | [\[FEATURE\] Menu Bar Only Mode (Hide Dock Icon Option)](https://github.com/anthropics/claude-code/issues/16082) |
 | 131 | Codex | [Control over auto-compaction parameters](https://github.com/openai/codex/issues/4106) |
 | 118 | Codex | [Feature request: support multiple named accounts per app/connector](https://github.com/openai/codex/issues/20500) |
-| 98 | Codex | [Prevent Configuration Pollution: Separate `projects.xxxx.trusted_level` from `config.toml`](https://github.com/openai/codex/issues/14601) |
+| 99 | Codex | [Prevent Configuration Pollution: Separate `projects.xxxx.trusted_level` from `config.toml`](https://github.com/openai/codex/issues/14601) |
 | 97 | Codex | [Feature Request: Native Azure DevOps (Azure Repos) Integration for Codex](https://github.com/openai/codex/issues/10665) |
 | 89 | Codex | [Feature Request: Allow users to completely disable Pets and remove the "Show Pet" menu entry](https://github.com/openai/codex/issues/34349) |
 | 49 | Copilot CLI | [Allow users to configure submit key (e.g., Ctrl+Enter) to prevent accidental submission with IME in…](https://github.com/github/copilot-cli/issues/1972) |

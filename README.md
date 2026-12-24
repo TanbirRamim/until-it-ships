@@ -46,13 +46,13 @@ In Claude Code, as a plugin:
 ## The list
 
 <!-- BEGIN INDEX -->
-Tracking **105** open issues with **20,750** 👍 across 5 agents. **56** have at least one community fix; **49** have none. Updated 2026-12-24.
+Tracking **105** open issues with **20,753** 👍 across 5 agents. **56** have at least one community fix; **49** have none. Updated 2026-12-24.
 
 ### Claude Code: Most-wanted open issues
 
 | 👍 | Problem | Community fixes linked in the thread |
 |---:|---|---|
-| 1,255 | [\[FEATURE\] Add the ability to manage multiple Claude accounts within the Claude Desktop ap…](https://github.com/anthropics/claude-code/issues/18435) <sub>open 11 mo</sub> | [claude-multi-desktop](https://github.com/jackson-cmd/claude-multi-desktop) ★743 · [claude-account-switcher](https://github.com/SnlperStripes/claude-account-switcher) ★103 · [claude-switch](https://github.com/SaschaHeyer/claude-switch) ★73 · +29 |
+| 1,257 | [\[FEATURE\] Add the ability to manage multiple Claude accounts within the Claude Desktop ap…](https://github.com/anthropics/claude-code/issues/18435) <sub>open 11 mo</sub> | [claude-multi-desktop](https://github.com/jackson-cmd/claude-multi-desktop) ★743 · [claude-account-switcher](https://github.com/SnlperStripes/claude-account-switcher) ★103 · [claude-switch](https://github.com/SaschaHeyer/claude-switch) ★73 · +29 |
 | 1,214 | [Bring Back Buddy — A Consolidated Plea from the Community](https://github.com/anthropics/claude-code/issues/45596) <sub>open 8 mo</sub> | [Buddi](https://github.com/talkvalue/Buddi) ★92 · [GlimmerYourBuddy](https://github.com/reallyunintented/GlimmerYourBuddy) ★6 · [urchin-tribute](https://github.com/HyverSynclare/urchin-tribute) ★0 |
 | 821 | [Bug Report: Privacy violation in User-Agent header](https://github.com/anthropics/claude-code/issues/107757) <sub>open 1 mo</sub> | [Baldanders](https://github.com/Nahuel990/Baldanders) ★27 · [aiproxy](https://github.com/cucooOnGithub/aiproxy) ★7 · [whoami-guard](https://github.com/ChrystianSchutz/whoami-guard) ★6 · +3 |
 | 818 | [\[BUG\] Phone verification](https://github.com/anthropics/claude-code/issues/34229) <sub>open 9 mo</sub> | _only the vendor can fix this_ |
@@ -197,7 +197,7 @@ The most-upvoted open issues where nobody has linked a tool. If you build one, p
 | 193 | Claude Code | [\[FEATURE\] Menu Bar Only Mode (Hide Dock Icon Option)](https://github.com/anthropics/claude-code/issues/16082) |
 | 131 | Codex | [Control over auto-compaction parameters](https://github.com/openai/codex/issues/4106) |
 | 118 | Codex | [Feature request: support multiple named accounts per app/connector](https://github.com/openai/codex/issues/20500) |
-| 98 | Codex | [Prevent Configuration Pollution: Separate `projects.xxxx.trusted_level` from `config.toml`](https://github.com/openai/codex/issues/14601) |
+| 99 | Codex | [Prevent Configuration Pollution: Separate `projects.xxxx.trusted_level` from `config.toml`](https://github.com/openai/codex/issues/14601) |
 | 97 | Codex | [Feature Request: Native Azure DevOps (Azure Repos) Integration for Codex](https://github.com/openai/codex/issues/10665) |
 | 89 | Codex | [Feature Request: Allow users to completely disable Pets and remove the "Show Pet" menu entry](https://github.com/openai/codex/issues/34349) |
 | 49 | Copilot CLI | [Allow users to configure submit key (e.g., Ctrl+Enter) to prevent accidental submission with IME in…](https://github.com/github/copilot-cli/issues/1972) |
