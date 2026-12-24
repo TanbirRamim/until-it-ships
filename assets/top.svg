@@ -7,21 +7,21 @@ text{font-family:ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,s
 </style>
 <rect class="bg" x="0" y="0" width="880" height="544" rx="14"/>
 <text class="ink h" x="24" y="34">Most-wanted, still open: top 2 per agent</text>
-<text class="mute s" x="24" y="52">105 open issues · 20,753 upvotes · 56 with a community fix · updated 2026-12-24</text>
+<text class="mute s" x="24" y="52">103 open issues · 20,681 upvotes · 57 with a community fix · updated 2026-12-24</text>
 <line class="rule" x1="24" x2="856" y1="64" y2="64" stroke-width="1"/>
 <rect x="24" y="77" width="8" height="8" rx="2" fill="#d97757"/>
 <text class="mute s" x="38" y="85">Claude Code</text>
 <text class="ink t" x="124" y="86">[FEATURE] Add the ability to manage multiple Claude acc…</text>
 <rect class="track" x="580" y="76" width="210" height="10" rx="5"/>
 <rect x="580" y="76" width="210" height="10" rx="5" fill="#d97757"/>
-<text class="ink n" x="802" y="85">1,257</text>
+<text class="ink n" x="802" y="85">1,260</text>
 <text class="mute s" x="124" y="101">32 fixes</text>
 <line class="rule" x1="24" x2="856" y1="108" y2="108" stroke-width="1"/>
 <rect x="24" y="121" width="8" height="8" rx="2" fill="#d97757"/>
 <text class="mute s" x="38" y="129">Claude Code</text>
 <text class="ink t" x="124" y="130">Bring Back Buddy — A Consolidated Plea from the Communi…</text>
 <rect class="track" x="580" y="120" width="210" height="10" rx="5"/>
-<rect x="580" y="120" width="203" height="10" rx="5" fill="#d97757"/>
+<rect x="580" y="120" width="202" height="10" rx="5" fill="#d97757"/>
 <text class="ink n" x="802" y="129">1,214</text>
 <text class="mute s" x="124" y="145">3 fixes</text>
 <line class="rule" x1="24" x2="856" y1="152" y2="152" stroke-width="1"/>
@@ -29,7 +29,7 @@ text{font-family:ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,s
 <text class="mute s" x="38" y="173">Codex</text>
 <text class="ink t" x="124" y="174">LSP integration (auto-detect + auto-install) for Codex…</text>
 <rect class="track" x="580" y="164" width="210" height="10" rx="5"/>
-<rect x="580" y="164" width="87" height="10" rx="5" fill="#3b82f6"/>
+<rect x="580" y="164" width="86" height="10" rx="5" fill="#3b82f6"/>
 <text class="ink n" x="802" y="173">519</text>
 <text class="mute s" x="124" y="189">6 fixes</text>
 <line class="rule" x1="24" x2="856" y1="196" y2="196" stroke-width="1"/>
@@ -38,7 +38,7 @@ text{font-family:ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,s
 <text class="ink t" x="124" y="218">Please make &quot;/undo&quot; back</text>
 <rect class="track" x="580" y="208" width="210" height="10" rx="5"/>
 <rect x="580" y="208" width="86" height="10" rx="5" fill="#3b82f6"/>
-<text class="ink n" x="802" y="217">516</text>
+<text class="ink n" x="802" y="217">517</text>
 <text class="mute s" x="124" y="233">11 fixes</text>
 <line class="rule" x1="24" x2="856" y1="240" y2="240" stroke-width="1"/>
 <rect x="24" y="253" width="8" height="8" rx="2" fill="#16a34a"/>
@@ -85,7 +85,7 @@ text{font-family:ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,s
 <text class="mute s" x="38" y="481">Copilot CLI</text>
 <text class="ink t" x="124" y="482">Bring back the GitHub Copilot in the CLI commands to no…</text>
 <rect class="track" x="580" y="472" width="210" height="10" rx="5"/>
-<rect x="580" y="472" width="13" height="10" rx="5" fill="#64748b"/>
+<rect x="580" y="472" width="12" height="10" rx="5" fill="#64748b"/>
 <text class="ink n" x="802" y="481">75</text>
 <text class="mute s" x="124" y="497">4 fixes</text>
 <text class="mute s" x="24" y="530">github.com/TanbirRamim/until-it-ships</text>

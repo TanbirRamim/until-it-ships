@@ -46,13 +46,13 @@ npx skills add TanbirRamim/until-it-ships
 ## 列表
 
 <!-- BEGIN INDEX -->
-正在跟踪 5 个编程智能体的 **105** 个未解决问题，共 **20,753** 个 👍。其中 **56** 个至少有一个社区修复，**49** 个还没有。更新于 2026-12-24。
+正在跟踪 5 个编程智能体的 **103** 个未解决问题，共 **20,681** 个 👍。其中 **57** 个至少有一个社区修复，**46** 个还没有。更新于 2026-12-24。
 
 ### Claude Code: 呼声最高的未解决问题
 
 | 👍 | 问题 | 讨论串里的社区修复 |
 |---:|---|---|
-| 1,257 | [\[FEATURE\] Add the ability to manage multiple Claude accounts within the Claude Desktop ap…](https://github.com/anthropics/claude-code/issues/18435) <sub>已开放 11 个月</sub> | [claude-multi-desktop](https://github.com/jackson-cmd/claude-multi-desktop) ★743 · [claude-account-switcher](https://github.com/SnlperStripes/claude-account-switcher) ★103 · [claude-switch](https://github.com/SaschaHeyer/claude-switch) ★73 · +29 |
+| 1,260 | [\[FEATURE\] Add the ability to manage multiple Claude accounts within the Claude Desktop ap…](https://github.com/anthropics/claude-code/issues/18435) <sub>已开放 11 个月</sub> | [claude-multi-desktop](https://github.com/jackson-cmd/claude-multi-desktop) ★743 · [claude-account-switcher](https://github.com/SnlperStripes/claude-account-switcher) ★103 · [claude-switch](https://github.com/SaschaHeyer/claude-switch) ★73 · +29 |
 | 1,214 | [Bring Back Buddy — A Consolidated Plea from the Community](https://github.com/anthropics/claude-code/issues/45596) <sub>已开放 8 个月</sub> | [Buddi](https://github.com/talkvalue/Buddi) ★92 · [GlimmerYourBuddy](https://github.com/reallyunintented/GlimmerYourBuddy) ★6 · [urchin-tribute](https://github.com/HyverSynclare/urchin-tribute) ★0 |
 | 821 | [Bug Report: Privacy violation in User-Agent header](https://github.com/anthropics/claude-code/issues/107757) <sub>已开放 1 个月</sub> | [Baldanders](https://github.com/Nahuel990/Baldanders) ★27 · [aiproxy](https://github.com/cucooOnGithub/aiproxy) ★7 · [whoami-guard](https://github.com/ChrystianSchutz/whoami-guard) ★6 · +3 |
 | 818 | [\[BUG\] Phone verification](https://github.com/anthropics/claude-code/issues/34229) <sub>已开放 9 个月</sub> | _只有官方能解决_ |
@@ -64,9 +64,9 @@ npx skills add TanbirRamim/until-it-ships
 | 503 | [Feature Request: India-Specific Pricing Plans (INR) for Claude & Claude Code](https://github.com/anthropics/claude-code/issues/17432) <sub>已开放 11 个月</sub> | _只有官方能解决_ |
 | 477 | [\[BUG\] Claude Max plan session limits exhausted abnormally fast since March 23, 2026 (CLI…](https://github.com/anthropics/claude-code/issues/38335) <sub>已开放 9 个月</sub> | [cc-cache-fix](https://github.com/Rangizingo/cc-cache-fix) ★551 · [claude-code-cache-fix](https://github.com/cnighswonger/claude-code-cache-fix) ★451 · [cozempic](https://github.com/Ruya-AI/cozempic) ★432 · +14 |
 | 467 | [Claude Code does not respect the XDG Base Directory specification](https://github.com/anthropics/claude-code/issues/1455) <sub>已开放 1.6 年</sub> | [claude-relocate](https://github.com/nrzz/claude-relocate) ★0 |
-| 448 | [\[BUG\] Claude 4.7, 4.8, 5.0, 5.5, and Fable increasingly default to repetitive rhetorical…](https://github.com/anthropics/claude-code/issues/77136) <sub>已开放 5 个月</sub> | [no-ai-slop](https://github.com/petergyang/no-ai-slop) ★14,384 · [yaplint](https://github.com/merchantmoh-debug/yaplint) ★7 · [low-pressure-claude-md](https://github.com/TJ11000/low-pressure-claude-md) ★1 · +2 |
+| 449 | [\[BUG\] Claude 4.7, 4.8, 5.0, 5.5, and Fable increasingly default to repetitive rhetorical…](https://github.com/anthropics/claude-code/issues/77136) <sub>已开放 5 个月</sub> | [no-ai-slop](https://github.com/petergyang/no-ai-slop) ★14,384 · [yaplint](https://github.com/merchantmoh-debug/yaplint) ★7 · [low-pressure-claude-md](https://github.com/TJ11000/low-pressure-claude-md) ★1 · +2 |
 | 445 | [Feature request: Connect Claude code to Claude projects](https://github.com/anthropics/claude-code/issues/2511) <sub>已开放 1.5 年</sub> | _只有官方能解决_ |
-| 378 | [\[BUG\] Claude in Chrome blocks all of amazon.com (Amazon Ads, KDP reports, product pages)…](https://github.com/anthropics/claude-code/issues/114233) <sub>已开放 18 天</sub> | [computer-use-mini](https://github.com/joenayer/computer-use-mini) ★8 |
+| 379 | [\[BUG\] Claude in Chrome blocks all of amazon.com (Amazon Ads, KDP reports, product pages)…](https://github.com/anthropics/claude-code/issues/114233) <sub>已开放 18 天</sub> | [computer-use-mini](https://github.com/joenayer/computer-use-mini) ★8 |
 
 ……另有 15 个，见[网站](https://tanbirramim.github.io/until-it-ships/)。
 
@@ -75,9 +75,9 @@ npx skills add TanbirRamim/until-it-ships
 | 👍 | 问题 | 讨论串里的社区修复 |
 |---:|---|---|
 | 519 | [LSP integration (auto-detect + auto-install) for Codex CLI](https://github.com/openai/codex/issues/8745) <sub>已开放 11 个月</sub> | [codanna](https://github.com/bartolli/codanna) ★770 · [rust-lsp-plugin](https://github.com/fedemagnani/rust-lsp-plugin) ★11 · [symbolhop](https://github.com/stanczykwyatt/symbolhop) ★3 · +3 |
-| 516 | [Please make "/undo" back](https://github.com/openai/codex/issues/9203) <sub>已开放 11 个月</sub> | [deja-vu](https://github.com/vshulcz/deja-vu) ★1,980 · [unwreck](https://github.com/ayushdoesdev/unwreck) ★3 · [mulligan](https://github.com/stanczykwyatt/mulligan) ★2 · +8 |
+| 517 | [Please make "/undo" back](https://github.com/openai/codex/issues/9203) <sub>已开放 11 个月</sub> | [deja-vu](https://github.com/vshulcz/deja-vu) ★1,980 · [unwreck](https://github.com/ayushdoesdev/unwreck) ★3 · [mulligan](https://github.com/stanczykwyatt/mulligan) ★2 · +8 |
 | 399 | [Codex Desktop for macOS repeatedly triggers `syspolicyd` / `trustd` CPU and memory runaway](https://github.com/openai/codex/issues/25719) <sub>已开放 6 个月</sub> | [codex-guard](https://github.com/celesticlabs/codex-guard) ★1 |
-| 262 | [December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus](https://github.com/openai/codex/issues/58530) <sub>已开放 1 个月</sub> | _只有官方能解决_ |
+| 264 | [December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus](https://github.com/openai/codex/issues/58530) <sub>已开放 1 个月</sub> | _只有官方能解决_ |
 | 247 | [IDE-integrated diff / approval](https://github.com/openai/codex/issues/2998) <sub>已开放 1.3 年</sub> | [DiffTracker](https://github.com/TinyTigerPan/DiffTracker) ★13 · [Codex-VSCode-Diff](https://github.com/codetin/Codex-VSCode-Diff) ★0 |
 | 248 | [Voice transcription for IDE extension](https://github.com/openai/codex/issues/3000) <sub>已开放 1.3 年</sub> | [MyVoiceTyping](https://github.com/botaruibo/MyVoiceTyping) ★16 · [mywhisper](https://github.com/phplego/mywhisper) ★2 |
 | 236 | [CLI: Add /rewind checkpoint restore that reverts both chat context and Codex-applied code…](https://github.com/openai/codex/issues/11626) <sub>已开放 10 个月</sub> | [deja-vu](https://github.com/vshulcz/deja-vu) ★1,980 · [codex-rewind](https://github.com/extracurricular-ai/codex-rewind) ★59 · [unwreck](https://github.com/ayushdoesdev/unwreck) ★3 · +5 |
@@ -112,20 +112,18 @@ npx skills add TanbirRamim/until-it-ships
 | 167 | [\[FEATURE\]:Official - OpenCode VS Code extension](https://github.com/anomalyco/opencode/issues/11176) <sub>已开放 10 个月</sub> | [openchamber](https://github.com/openchamber/openchamber) ★13,995 · [opencode-copilot-chat](https://github.com/ltmoerdani/opencode-copilot-chat) ★220 · [opencode-sidecar](https://github.com/Cadogy/opencode-sidecar) ★8 · +2 |
 | 72 | [\[FEATURE\]: "Auto mode" LLM model classifier auto-approval for permissions](https://github.com/anomalyco/opencode/issues/37564) <sub>已开放 5 个月</sub> | [opencode-decisions](https://github.com/atvari-eu/opencode-decisions) ★11 |
 | 65 | [V2: port LSP and formatter services](https://github.com/anomalyco/opencode/issues/38528) <sub>已开放 5 个月</sub> | [skills](https://github.com/AlexeyShirshov/skills) ★15 · [opencode-lsp-reborn](https://github.com/dhaern/opencode-lsp-reborn) ★4 |
-| 55 | [\[FEATURE\]: Restore the legacy UI with the persistent left sidebar as an option](https://github.com/anomalyco/opencode/issues/48882) <sub>已开放 3 个月</sub> | [opencode-legacy-patch](https://github.com/valledemena/opencode-legacy-patch) ★2 |
 | 47 | [\[FEATURE\]:\[v2\] add no password flag for "opencode2 serve"](https://github.com/anomalyco/opencode/issues/43039) <sub>已开放 4 个月</sub> | _暂无_ |
 | 47 | [\[FEATURE\]: Setting to limit max number of parallel subagents](https://github.com/anomalyco/opencode/issues/27110) <sub>已开放 7 个月</sub> | [opencode-subagent-cap](https://github.com/nightlab-agent/opencode-subagent-cap) ★0 |
 | 37 | [Free tier issues: read this first, then post your report here](https://github.com/anomalyco/opencode/issues/59387) <sub>已开放 1 个月</sub> | _只有官方能解决_ |
 | 36 | [Payment Declined After 3 Months Despite No Issue With Card or Bank](https://github.com/anomalyco/opencode/issues/45278) <sub>已开放 3 个月</sub> | _只有官方能解决_ |
+| 32 | [\[FEATURE\]: Auto-sync projects in web UI from server](https://github.com/anomalyco/opencode/issues/13626) <sub>已开放 10 个月</sub> | _暂无_ |
 | 31 | [Message timestamp option is missing in OpenCode CLI v2.0.8](https://github.com/anomalyco/opencode/issues/49742) <sub>已开放 3 个月</sub> | [opencode TUI plugin: session timestamp footer (▲ last message / ▼ last activity)](https://gist.github.com/imkean/b81e47aa56a6c41c85a3556c221e89b6) |
-| 31 | [\[FEATURE\]: Auto-sync projects in web UI from server](https://github.com/anomalyco/opencode/issues/13626) <sub>已开放 10 个月</sub> | _暂无_ |
 | 30 | [\[FEATURE\]: ability to revert/fork from the ai message, not only from the user's](https://github.com/anomalyco/opencode/issues/8689) <sub>已开放 11 个月</sub> | [opencode-question-undo](https://github.com/yuru-komono/opencode-question-undo) ★0 |
 | 29 | [\[FEATURE\]: Add "Retry Now" button to skip rate limit retry countdown](https://github.com/anomalyco/opencode/issues/15988) <sub>已开放 9 个月</sub> | [opencode_retrypush](https://github.com/aleks-spv/opencode_retrypush) ★3 · [Opencode retry plugin](https://gist.github.com/Trung0246/4a68066d44fba4a2eb145f804007b48e) |
 | 28 | [\[FEATURE\]: GitHub Copilot Fusion support (Standard / High / Max tiers)](https://github.com/anomalyco/opencode/issues/63300) <sub>已开放 1 个月</sub> | _只有官方能解决_ |
-| 28 | [\[FEATURE\]: Built-in Antigravity provider over the `antigravity-acp` runtime](https://github.com/anomalyco/opencode/issues/65419) <sub>已开放 1 个月</sub> | _只有官方能解决_ |
-| 27 | [desktop: permission prompt hides "Allow once" behind a dropdown, steering users toward "A…](https://github.com/anomalyco/opencode/issues/72109) <sub>已开放 6 天</sub> | _暂无_ |
-
-……另有 2 个，见[网站](https://tanbirramim.github.io/until-it-ships/)。
+| 27 | [\[FEATURE\]:Restore Foreground Subagent Execution](https://github.com/anomalyco/opencode/issues/64073) <sub>已开放 1 个月</sub> | _暂无_ |
+| 27 | [desktop: permission prompt hides "Allow once" behind a dropdown, steering users toward "A…](https://github.com/anomalyco/opencode/issues/72109) <sub>已开放 7 天</sub> | [beacon](https://github.com/Beaconfirewall/beacon) ★5 |
+| 25 | [\[FEATURE\]: Information on where the models are hosted](https://github.com/anomalyco/opencode/issues/39847) <sub>已开放 4 个月</sub> | _只有官方能解决_ |
 
 ### Copilot CLI: 呼声最高的未解决问题
 
@@ -194,7 +192,7 @@ npx skills add TanbirRamim/until-it-ships
 | 298 | Claude Code | [\[BUG\] In-progress Call causes Screen Flickering](https://github.com/anthropics/claude-code/issues/769) |
 | 199 | Codex | [PDF support](https://github.com/openai/codex/issues/1797) |
 | 199 | Codex | [CLI: make `daemon_auto_start` opt-in — a persistent, self-updating background daemon shouldn't be t…](https://github.com/openai/codex/issues/48195) |
-| 193 | Claude Code | [\[FEATURE\] Menu Bar Only Mode (Hide Dock Icon Option)](https://github.com/anthropics/claude-code/issues/16082) |
+| 194 | Claude Code | [\[FEATURE\] Menu Bar Only Mode (Hide Dock Icon Option)](https://github.com/anthropics/claude-code/issues/16082) |
 | 131 | Codex | [Control over auto-compaction parameters](https://github.com/openai/codex/issues/4106) |
 | 118 | Codex | [Feature request: support multiple named accounts per app/connector](https://github.com/openai/codex/issues/20500) |
 | 99 | Codex | [Prevent Configuration Pollution: Separate `projects.xxxx.trusted_level` from `config.toml`](https://github.com/openai/codex/issues/14601) |

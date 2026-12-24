@@ -322,6 +322,32 @@
     ]
    }
   },
+  "Beaconfirewall/beacon": {
+   "_fetched": "2026-12-24",
+   "meta": {
+    "archived": false,
+    "created_at": "2026-12-22T07:34:00Z",
+    "description": "Offline AI firewall for AI agents and MCP. Blocks prompt injection and hidden instructions in tool outputs, emails, documents and MCP tool descriptions before the agent acts. Single Rust binary, 100% local, about 0.26 ms per check. Free for individual developers.",
+    "fork": false,
+    "full_name": "Beaconfirewall/beacon",
+    "html_url": "https://github.com/Beaconfirewall/beacon",
+    "language": "Python",
+    "license": "NOASSERTION",
+    "name": "beacon",
+    "pushed_at": "2026-12-24T10:40:46Z",
+    "stars": 5,
+    "topics": [
+     "agent-security",
+     "ai-agents",
+     "ai-security",
+     "claude-code",
+     "cli",
+     "cursor",
+     "cybersecurity",
+     "firewall"
+    ]
+   }
+  },
   "BigKunLun/VoiceInput-Patch": {
    "_fetched": "2026-12-24",
    "meta": {
@@ -5776,6 +5802,23 @@
     ]
    }
   },
+  "pshlos46/codex-usage-audit": {
+   "_fetched": "2026-12-24",
+   "meta": {
+    "archived": false,
+    "created_at": "2026-12-24T08:14:12Z",
+    "description": "Private, offline Codex usage and cache analysis for macOS, Windows and Linux. Read-only logs, local reports, no uploads, telemetry or API calls.",
+    "fork": false,
+    "full_name": "pshlos46/codex-usage-audit",
+    "html_url": "https://github.com/pshlos46/codex-usage-audit",
+    "language": "Python",
+    "license": "MIT",
+    "name": "codex-usage-audit",
+    "pushed_at": "2026-12-24T09:13:54Z",
+    "stars": 0,
+    "topics": []
+   }
+  },
   "psumbera/codex": {
    "_fetched": "2026-12-24",
    "meta": {
@@ -7744,9 +7787,9 @@
    "updated_at": "2026-12-04T07:52:52Z"
   },
   "anomalyco/opencode#45278": {
-   "comments": 62,
+   "comments": 65,
    "mentions": [],
-   "updated_at": "2026-12-22T12:29:59Z"
+   "updated_at": "2026-12-24T09:44:54Z"
   },
   "anomalyco/opencode#48882": {
    "comments": 61,
@@ -7787,7 +7830,7 @@
    "updated_at": "2026-12-14T17:28:27Z"
   },
   "anomalyco/opencode#59387": {
-   "comments": 512,
+   "comments": 516,
    "mentions": [
     {
      "by_author": true,
@@ -7803,7 +7846,7 @@
      "url": "https://github.com/kosumosuSpb/opencode-agentic-kit"
     }
    ],
-   "updated_at": "2026-12-24T03:41:39Z"
+   "updated_at": "2026-12-24T11:20:27Z"
   },
   "anomalyco/opencode#6096": {
    "comments": 21,
@@ -7950,9 +7993,23 @@
    "updated_at": "2026-12-05T09:15:58Z"
   },
   "anomalyco/opencode#72109": {
-   "comments": 20,
-   "mentions": [],
-   "updated_at": "2026-12-23T11:23:52Z"
+   "comments": 21,
+   "mentions": [
+    {
+     "by_author": true,
+     "comment_url": "https://github.com/anomalyco/opencode/issues/72109#issuecomment-8027767467",
+     "first_at": "2026-12-24T09:13:12Z",
+     "first_by": "Beaconfirewall",
+     "key": "Beaconfirewall/beacon",
+     "kind": "repo",
+     "owner": "Beaconfirewall",
+     "recommenders": [
+      "Beaconfirewall"
+     ],
+     "url": "https://github.com/Beaconfirewall/beacon"
+    }
+   ],
+   "updated_at": "2026-12-24T09:13:12Z"
   },
   "anomalyco/opencode#7602": {
    "comments": 32,
@@ -8179,7 +8236,7 @@
    "updated_at": "2026-12-18T01:30:04Z"
   },
   "anthropics/claude-code#114233": {
-   "comments": 278,
+   "comments": 279,
    "mentions": [
     {
      "by_author": true,
@@ -8195,7 +8252,7 @@
      "url": "https://github.com/joenayer/computer-use-mini"
     }
    ],
-   "updated_at": "2026-12-23T23:02:31Z"
+   "updated_at": "2026-12-24T07:18:37Z"
   },
   "anthropics/claude-code#1455": {
    "comments": 75,
@@ -9403,7 +9460,7 @@
    "updated_at": "2026-12-09T03:42:32Z"
   },
   "anthropics/claude-code#27302": {
-   "comments": 356,
+   "comments": 357,
    "mentions": [
     {
      "by_author": true,
@@ -9510,7 +9567,7 @@
      "url": "https://github.com/rayhu/surfski"
     }
    ],
-   "updated_at": "2026-12-23T18:41:15Z"
+   "updated_at": "2026-12-24T09:37:15Z"
   },
   "anthropics/claude-code#28240": {
    "comments": 49,
@@ -10750,9 +10807,9 @@
    "updated_at": "2026-07-22T14:17:35Z"
   },
   "github/copilot-cli#5220": {
-   "comments": 5,
+   "comments": 6,
    "mentions": [],
-   "updated_at": "2026-12-18T15:52:00Z"
+   "updated_at": "2026-12-24T12:23:23Z"
   },
   "github/copilot-cli#53": {
    "comments": 37,
@@ -11436,7 +11493,7 @@
      "url": "https://github.com/Jovancoding/Network-AI"
     }
    ],
-   "updated_at": "2026-12-24T06:15:23Z"
+   "updated_at": "2026-12-24T12:12:33Z"
   },
   "google-gemini/gemini-cli#4556": {
    "comments": 28,
@@ -12695,9 +12752,23 @@
    "updated_at": "2026-12-11T11:48:02Z"
   },
   "openai/codex#68137": {
-   "comments": 22,
-   "mentions": [],
-   "updated_at": "2026-12-20T13:44:50Z"
+   "comments": 23,
+   "mentions": [
+    {
+     "by_author": true,
+     "comment_url": "https://github.com/openai/codex/issues/68137#issuecomment-8028083015",
+     "first_at": "2026-12-24T09:25:02Z",
+     "first_by": "pshlos46",
+     "key": "pshlos46/codex-usage-audit",
+     "kind": "repo",
+     "owner": "pshlos46",
+     "recommenders": [
+      "pshlos46"
+     ],
+     "url": "https://github.com/pshlos46/codex-usage-audit"
+    }
+   ],
+   "updated_at": "2026-12-24T10:26:29Z"
   },
   "openai/codex#8745": {
    "comments": 73,

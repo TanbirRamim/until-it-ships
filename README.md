@@ -46,13 +46,13 @@ In Claude Code, as a plugin:
 ## The list
 
 <!-- BEGIN INDEX -->
-Tracking **105** open issues with **20,753** 👍 across 5 agents. **56** have at least one community fix; **49** have none. Updated 2026-12-24.
+Tracking **103** open issues with **20,681** 👍 across 5 agents. **57** have at least one community fix; **46** have none. Updated 2026-12-24.
 
 ### Claude Code: Most-wanted open issues
 
 | 👍 | Problem | Community fixes linked in the thread |
 |---:|---|---|
-| 1,257 | [\[FEATURE\] Add the ability to manage multiple Claude accounts within the Claude Desktop ap…](https://github.com/anthropics/claude-code/issues/18435) <sub>open 11 mo</sub> | [claude-multi-desktop](https://github.com/jackson-cmd/claude-multi-desktop) ★743 · [claude-account-switcher](https://github.com/SnlperStripes/claude-account-switcher) ★103 · [claude-switch](https://github.com/SaschaHeyer/claude-switch) ★73 · +29 |
+| 1,260 | [\[FEATURE\] Add the ability to manage multiple Claude accounts within the Claude Desktop ap…](https://github.com/anthropics/claude-code/issues/18435) <sub>open 11 mo</sub> | [claude-multi-desktop](https://github.com/jackson-cmd/claude-multi-desktop) ★743 · [claude-account-switcher](https://github.com/SnlperStripes/claude-account-switcher) ★103 · [claude-switch](https://github.com/SaschaHeyer/claude-switch) ★73 · +29 |
 | 1,214 | [Bring Back Buddy — A Consolidated Plea from the Community](https://github.com/anthropics/claude-code/issues/45596) <sub>open 8 mo</sub> | [Buddi](https://github.com/talkvalue/Buddi) ★92 · [GlimmerYourBuddy](https://github.com/reallyunintented/GlimmerYourBuddy) ★6 · [urchin-tribute](https://github.com/HyverSynclare/urchin-tribute) ★0 |
 | 821 | [Bug Report: Privacy violation in User-Agent header](https://github.com/anthropics/claude-code/issues/107757) <sub>open 1 mo</sub> | [Baldanders](https://github.com/Nahuel990/Baldanders) ★27 · [aiproxy](https://github.com/cucooOnGithub/aiproxy) ★7 · [whoami-guard](https://github.com/ChrystianSchutz/whoami-guard) ★6 · +3 |
 | 818 | [\[BUG\] Phone verification](https://github.com/anthropics/claude-code/issues/34229) <sub>open 9 mo</sub> | _only the vendor can fix this_ |
@@ -64,9 +64,9 @@ Tracking **105** open issues with **20,753** 👍 across 5 agents. **56** have a
 | 503 | [Feature Request: India-Specific Pricing Plans (INR) for Claude & Claude Code](https://github.com/anthropics/claude-code/issues/17432) <sub>open 11 mo</sub> | _only the vendor can fix this_ |
 | 477 | [\[BUG\] Claude Max plan session limits exhausted abnormally fast since March 23, 2026 (CLI…](https://github.com/anthropics/claude-code/issues/38335) <sub>open 9 mo</sub> | [cc-cache-fix](https://github.com/Rangizingo/cc-cache-fix) ★551 · [claude-code-cache-fix](https://github.com/cnighswonger/claude-code-cache-fix) ★451 · [cozempic](https://github.com/Ruya-AI/cozempic) ★432 · +14 |
 | 467 | [Claude Code does not respect the XDG Base Directory specification](https://github.com/anthropics/claude-code/issues/1455) <sub>open 1.6 yr</sub> | [claude-relocate](https://github.com/nrzz/claude-relocate) ★0 |
-| 448 | [\[BUG\] Claude 4.7, 4.8, 5.0, 5.5, and Fable increasingly default to repetitive rhetorical…](https://github.com/anthropics/claude-code/issues/77136) <sub>open 5 mo</sub> | [no-ai-slop](https://github.com/petergyang/no-ai-slop) ★14,384 · [yaplint](https://github.com/merchantmoh-debug/yaplint) ★7 · [low-pressure-claude-md](https://github.com/TJ11000/low-pressure-claude-md) ★1 · +2 |
+| 449 | [\[BUG\] Claude 4.7, 4.8, 5.0, 5.5, and Fable increasingly default to repetitive rhetorical…](https://github.com/anthropics/claude-code/issues/77136) <sub>open 5 mo</sub> | [no-ai-slop](https://github.com/petergyang/no-ai-slop) ★14,384 · [yaplint](https://github.com/merchantmoh-debug/yaplint) ★7 · [low-pressure-claude-md](https://github.com/TJ11000/low-pressure-claude-md) ★1 · +2 |
 | 445 | [Feature request: Connect Claude code to Claude projects](https://github.com/anthropics/claude-code/issues/2511) <sub>open 1.5 yr</sub> | _only the vendor can fix this_ |
-| 378 | [\[BUG\] Claude in Chrome blocks all of amazon.com (Amazon Ads, KDP reports, product pages)…](https://github.com/anthropics/claude-code/issues/114233) <sub>open 18 d</sub> | [computer-use-mini](https://github.com/joenayer/computer-use-mini) ★8 |
+| 379 | [\[BUG\] Claude in Chrome blocks all of amazon.com (Amazon Ads, KDP reports, product pages)…](https://github.com/anthropics/claude-code/issues/114233) <sub>open 18 d</sub> | [computer-use-mini](https://github.com/joenayer/computer-use-mini) ★8 |
 
 …and 15 more on [the site](https://tanbirramim.github.io/until-it-ships/).
 
@@ -75,9 +75,9 @@ Tracking **105** open issues with **20,753** 👍 across 5 agents. **56** have a
 | 👍 | Problem | Community fixes linked in the thread |
 |---:|---|---|
 | 519 | [LSP integration (auto-detect + auto-install) for Codex CLI](https://github.com/openai/codex/issues/8745) <sub>open 11 mo</sub> | [codanna](https://github.com/bartolli/codanna) ★770 · [rust-lsp-plugin](https://github.com/fedemagnani/rust-lsp-plugin) ★11 · [symbolhop](https://github.com/stanczykwyatt/symbolhop) ★3 · +3 |
-| 516 | [Please make "/undo" back](https://github.com/openai/codex/issues/9203) <sub>open 11 mo</sub> | [deja-vu](https://github.com/vshulcz/deja-vu) ★1,980 · [unwreck](https://github.com/ayushdoesdev/unwreck) ★3 · [mulligan](https://github.com/stanczykwyatt/mulligan) ★2 · +8 |
+| 517 | [Please make "/undo" back](https://github.com/openai/codex/issues/9203) <sub>open 11 mo</sub> | [deja-vu](https://github.com/vshulcz/deja-vu) ★1,980 · [unwreck](https://github.com/ayushdoesdev/unwreck) ★3 · [mulligan](https://github.com/stanczykwyatt/mulligan) ★2 · +8 |
 | 399 | [Codex Desktop for macOS repeatedly triggers `syspolicyd` / `trustd` CPU and memory runaway](https://github.com/openai/codex/issues/25719) <sub>open 6 mo</sub> | [codex-guard](https://github.com/celesticlabs/codex-guard) ★1 |
-| 262 | [December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus](https://github.com/openai/codex/issues/58530) <sub>open 1 mo</sub> | _only the vendor can fix this_ |
+| 264 | [December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus](https://github.com/openai/codex/issues/58530) <sub>open 1 mo</sub> | _only the vendor can fix this_ |
 | 247 | [IDE-integrated diff / approval](https://github.com/openai/codex/issues/2998) <sub>open 1.3 yr</sub> | [DiffTracker](https://github.com/TinyTigerPan/DiffTracker) ★13 · [Codex-VSCode-Diff](https://github.com/codetin/Codex-VSCode-Diff) ★0 |
 | 248 | [Voice transcription for IDE extension](https://github.com/openai/codex/issues/3000) <sub>open 1.3 yr</sub> | [MyVoiceTyping](https://github.com/botaruibo/MyVoiceTyping) ★16 · [mywhisper](https://github.com/phplego/mywhisper) ★2 |
 | 236 | [CLI: Add /rewind checkpoint restore that reverts both chat context and Codex-applied code…](https://github.com/openai/codex/issues/11626) <sub>open 10 mo</sub> | [deja-vu](https://github.com/vshulcz/deja-vu) ★1,980 · [codex-rewind](https://github.com/extracurricular-ai/codex-rewind) ★59 · [unwreck](https://github.com/ayushdoesdev/unwreck) ★3 · +5 |
@@ -112,20 +112,18 @@ Tracking **105** open issues with **20,753** 👍 across 5 agents. **56** have a
 | 167 | [\[FEATURE\]:Official - OpenCode VS Code extension](https://github.com/anomalyco/opencode/issues/11176) <sub>open 10 mo</sub> | [openchamber](https://github.com/openchamber/openchamber) ★13,995 · [opencode-copilot-chat](https://github.com/ltmoerdani/opencode-copilot-chat) ★220 · [opencode-sidecar](https://github.com/Cadogy/opencode-sidecar) ★8 · +2 |
 | 72 | [\[FEATURE\]: "Auto mode" LLM model classifier auto-approval for permissions](https://github.com/anomalyco/opencode/issues/37564) <sub>open 5 mo</sub> | [opencode-decisions](https://github.com/atvari-eu/opencode-decisions) ★11 |
 | 65 | [V2: port LSP and formatter services](https://github.com/anomalyco/opencode/issues/38528) <sub>open 5 mo</sub> | [skills](https://github.com/AlexeyShirshov/skills) ★15 · [opencode-lsp-reborn](https://github.com/dhaern/opencode-lsp-reborn) ★4 |
-| 55 | [\[FEATURE\]: Restore the legacy UI with the persistent left sidebar as an option](https://github.com/anomalyco/opencode/issues/48882) <sub>open 3 mo</sub> | [opencode-legacy-patch](https://github.com/valledemena/opencode-legacy-patch) ★2 |
 | 47 | [\[FEATURE\]:\[v2\] add no password flag for "opencode2 serve"](https://github.com/anomalyco/opencode/issues/43039) <sub>open 4 mo</sub> | _none yet_ |
 | 47 | [\[FEATURE\]: Setting to limit max number of parallel subagents](https://github.com/anomalyco/opencode/issues/27110) <sub>open 7 mo</sub> | [opencode-subagent-cap](https://github.com/nightlab-agent/opencode-subagent-cap) ★0 |
 | 37 | [Free tier issues: read this first, then post your report here](https://github.com/anomalyco/opencode/issues/59387) <sub>open 1 mo</sub> | _only the vendor can fix this_ |
 | 36 | [Payment Declined After 3 Months Despite No Issue With Card or Bank](https://github.com/anomalyco/opencode/issues/45278) <sub>open 3 mo</sub> | _only the vendor can fix this_ |
+| 32 | [\[FEATURE\]: Auto-sync projects in web UI from server](https://github.com/anomalyco/opencode/issues/13626) <sub>open 10 mo</sub> | _none yet_ |
 | 31 | [Message timestamp option is missing in OpenCode CLI v2.0.8](https://github.com/anomalyco/opencode/issues/49742) <sub>open 3 mo</sub> | [opencode TUI plugin: session timestamp footer (▲ last message / ▼ last activity)](https://gist.github.com/imkean/b81e47aa56a6c41c85a3556c221e89b6) |
-| 31 | [\[FEATURE\]: Auto-sync projects in web UI from server](https://github.com/anomalyco/opencode/issues/13626) <sub>open 10 mo</sub> | _none yet_ |
 | 30 | [\[FEATURE\]: ability to revert/fork from the ai message, not only from the user's](https://github.com/anomalyco/opencode/issues/8689) <sub>open 11 mo</sub> | [opencode-question-undo](https://github.com/yuru-komono/opencode-question-undo) ★0 |
 | 29 | [\[FEATURE\]: Add "Retry Now" button to skip rate limit retry countdown](https://github.com/anomalyco/opencode/issues/15988) <sub>open 9 mo</sub> | [opencode_retrypush](https://github.com/aleks-spv/opencode_retrypush) ★3 · [Opencode retry plugin](https://gist.github.com/Trung0246/4a68066d44fba4a2eb145f804007b48e) |
 | 28 | [\[FEATURE\]: GitHub Copilot Fusion support (Standard / High / Max tiers)](https://github.com/anomalyco/opencode/issues/63300) <sub>open 1 mo</sub> | _only the vendor can fix this_ |
-| 28 | [\[FEATURE\]: Built-in Antigravity provider over the `antigravity-acp` runtime](https://github.com/anomalyco/opencode/issues/65419) <sub>open 1 mo</sub> | _only the vendor can fix this_ |
-| 27 | [desktop: permission prompt hides "Allow once" behind a dropdown, steering users toward "A…](https://github.com/anomalyco/opencode/issues/72109) <sub>open 6 d</sub> | _none yet_ |
-
-…and 2 more on [the site](https://tanbirramim.github.io/until-it-ships/).
+| 27 | [\[FEATURE\]:Restore Foreground Subagent Execution](https://github.com/anomalyco/opencode/issues/64073) <sub>open 1 mo</sub> | _none yet_ |
+| 27 | [desktop: permission prompt hides "Allow once" behind a dropdown, steering users toward "A…](https://github.com/anomalyco/opencode/issues/72109) <sub>open 7 d</sub> | [beacon](https://github.com/Beaconfirewall/beacon) ★5 |
+| 25 | [\[FEATURE\]: Information on where the models are hosted](https://github.com/anomalyco/opencode/issues/39847) <sub>open 4 mo</sub> | _only the vendor can fix this_ |
 
 ### Copilot CLI: Most-wanted open issues
 
@@ -194,7 +192,7 @@ The most-upvoted open issues where nobody has linked a tool. If you build one, p
 | 298 | Claude Code | [\[BUG\] In-progress Call causes Screen Flickering](https://github.com/anthropics/claude-code/issues/769) |
 | 199 | Codex | [PDF support](https://github.com/openai/codex/issues/1797) |
 | 199 | Codex | [CLI: make `daemon_auto_start` opt-in — a persistent, self-updating background daemon shouldn't be t…](https://github.com/openai/codex/issues/48195) |
-| 193 | Claude Code | [\[FEATURE\] Menu Bar Only Mode (Hide Dock Icon Option)](https://github.com/anthropics/claude-code/issues/16082) |
+| 194 | Claude Code | [\[FEATURE\] Menu Bar Only Mode (Hide Dock Icon Option)](https://github.com/anthropics/claude-code/issues/16082) |
 | 131 | Codex | [Control over auto-compaction parameters](https://github.com/openai/codex/issues/4106) |
 | 118 | Codex | [Feature request: support multiple named accounts per app/connector](https://github.com/openai/codex/issues/20500) |
 | 99 | Codex | [Prevent Configuration Pollution: Separate `projects.xxxx.trusted_level` from `config.toml`](https://github.com/openai/codex/issues/14601) |

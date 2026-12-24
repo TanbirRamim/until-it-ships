@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T06:24:43Z",
+ "generated_at": "2026-12-24T12:32:11Z",
  "agents": [
   {
    "id": "claude-code",
@@ -10,7 +10,7 @@
      "number": 18435,
      "title": "[FEATURE] Add the ability to manage multiple Claude accounts within the Claude Desktop app with easy switching between profiles.",
      "url": "https://github.com/anthropics/claude-code/issues/18435",
-     "upvotes": 1257,
+     "upvotes": 1260,
      "comments": 286,
      "created_at": "2026-01-15T22:31:59Z",
      "labels": [
@@ -872,7 +872,7 @@
      "title": "[FEATURE] Support multiple Connector accounts (same connector, different accounts) in Claude and Claude Code on the web (claude.ai/code)",
      "url": "https://github.com/anthropics/claude-code/issues/27302",
      "upvotes": 553,
-     "comments": 356,
+     "comments": 357,
      "created_at": "2026-02-21T02:14:14Z",
      "labels": [
       "enhancement",
@@ -1395,7 +1395,7 @@
      "number": 77136,
      "title": "[BUG] Claude 4.7, 4.8, 5.0, 5.5, and Fable increasingly default to repetitive rhetorical tics and often struggle to produce coherent prose despite explicit style instructions",
      "url": "https://github.com/anthropics/claude-code/issues/77136",
-     "upvotes": 448,
+     "upvotes": 449,
      "comments": 143,
      "created_at": "2026-07-13T10:41:27Z",
      "labels": [
@@ -1488,8 +1488,8 @@
      "number": 114233,
      "title": "[BUG] Claude in Chrome blocks all of amazon.com (Amazon Ads, KDP reports, product pages) with \"not allowed due to safety restrictions\" since 2026-12-05 — worked through 2026-12-04",
      "url": "https://github.com/anthropics/claude-code/issues/114233",
-     "upvotes": 378,
-     "comments": 278,
+     "upvotes": 379,
+     "comments": 279,
      "created_at": "2026-12-05T15:55:30Z",
      "labels": [
       "bug",
@@ -1912,7 +1912,7 @@
      "number": 16082,
      "title": "[FEATURE] Menu Bar Only Mode (Hide Dock Icon Option)",
      "url": "https://github.com/anthropics/claude-code/issues/16082",
-     "upvotes": 193,
+     "upvotes": 194,
      "comments": 23,
      "created_at": "2026-01-02T17:18:01Z",
      "labels": [
@@ -1971,7 +1971,7 @@
      "number": 32733,
      "title": "[FEATURE] Secure secrets injection for Claude Code on the web",
      "url": "https://github.com/anthropics/claude-code/issues/32733",
-     "upvotes": 187,
+     "upvotes": 188,
      "comments": 12,
      "created_at": "2026-03-10T05:48:54Z",
      "labels": [
@@ -2123,7 +2123,7 @@
      "title": "[FEATURE] Desktop app: option to make Enter insert a newline and Ctrl+Enter submit in the chat composer",
      "url": "https://github.com/anthropics/claude-code/issues/89673",
      "upvotes": 147,
-     "comments": 45,
+     "comments": 46,
      "created_at": "2026-08-26T01:06:27Z",
      "labels": [
       "enhancement",
@@ -2544,7 +2544,7 @@
      "number": 9203,
      "title": "Please make \"/undo\" back",
      "url": "https://github.com/openai/codex/issues/9203",
-     "upvotes": 516,
+     "upvotes": 517,
      "comments": 109,
      "created_at": "2026-01-14T10:46:08Z",
      "labels": [
@@ -2731,7 +2731,7 @@
      "number": 58530,
      "title": "December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus",
      "url": "https://github.com/openai/codex/issues/58530",
-     "upvotes": 262,
+     "upvotes": 264,
      "comments": 265,
      "created_at": "2026-10-31T10:17:51Z",
      "labels": [
@@ -3735,14 +3735,28 @@
      "title": "Codex weekly usage after Chat/Work merge: 51% fewer tokens at 12% used despite lower Max effort share, plus early reset",
      "url": "https://github.com/openai/codex/issues/68137",
      "upvotes": 91,
-     "comments": 22,
+     "comments": 23,
      "created_at": "2026-12-15T07:54:59Z",
      "labels": [
       "bug",
       "rate-limits",
       "CLI"
      ],
-     "fixes": [],
+     "fixes": [
+      {
+       "key": "pshlos46/codex-usage-audit",
+       "url": "https://github.com/pshlos46/codex-usage-audit",
+       "name": "codex-usage-audit",
+       "description": "Private, offline Codex usage and cache analysis for macOS, Windows and Linux. Read-only logs, local reports, no uploads, telemetry or API calls.",
+       "stars": 0,
+       "pushed_at": "2026-12-24T09:13:54Z",
+       "archived": false,
+       "by_author": true,
+       "comment_url": "https://github.com/openai/codex/issues/68137#issuecomment-8028083015",
+       "wide_promo": false,
+       "curated": false
+      }
+     ],
      "vendor_only": true
     },
     {
@@ -5182,32 +5196,6 @@
      ]
     },
     {
-     "number": 48882,
-     "title": "[FEATURE]: Restore the legacy UI with the persistent left sidebar as an option",
-     "url": "https://github.com/anomalyco/opencode/issues/48882",
-     "upvotes": 55,
-     "comments": 61,
-     "created_at": "2026-09-14T00:24:33Z",
-     "labels": [
-      "type/feature"
-     ],
-     "fixes": [
-      {
-       "key": "valledemena/opencode-legacy-patch",
-       "url": "https://github.com/valledemena/opencode-legacy-patch",
-       "name": "opencode-legacy-patch",
-       "description": "Restores the legacy UI of OpenCode Desktop (Windows) via a same-length app.asar sunset patch",
-       "stars": 2,
-       "pushed_at": "2026-10-26T12:48:09Z",
-       "archived": false,
-       "by_author": false,
-       "comment_url": "https://github.com/anomalyco/opencode/issues/48882#issuecomment-6052605667",
-       "wide_promo": false,
-       "curated": false
-      }
-     ]
-    },
-    {
      "number": 43039,
      "title": "[FEATURE]:[v2] add no password flag for \"opencode2 serve\"",
      "url": "https://github.com/anomalyco/opencode/issues/43039",
@@ -5250,7 +5238,7 @@
      "title": "Free tier issues: read this first, then post your report here",
      "url": "https://github.com/anomalyco/opencode/issues/59387",
      "upvotes": 37,
-     "comments": 512,
+     "comments": 516,
      "created_at": "2026-10-26T20:02:23Z",
      "labels": [
       "zen"
@@ -5263,13 +5251,25 @@
      "title": "Payment Declined After 3 Months Despite No Issue With Card or Bank",
      "url": "https://github.com/anomalyco/opencode/issues/45278",
      "upvotes": 36,
-     "comments": 62,
+     "comments": 65,
      "created_at": "2026-08-26T14:05:26Z",
      "labels": [
       "type/support"
      ],
      "fixes": [],
      "vendor_only": true
+    },
+    {
+     "number": 13626,
+     "title": "[FEATURE]: Auto-sync projects in web UI from server",
+     "url": "https://github.com/anomalyco/opencode/issues/13626",
+     "upvotes": 32,
+     "comments": 21,
+     "created_at": "2026-02-14T18:31:20Z",
+     "labels": [
+      "type/feature"
+     ],
+     "fixes": []
     },
     {
      "number": 49742,
@@ -5296,18 +5296,6 @@
        "curated": false
       }
      ]
-    },
-    {
-     "number": 13626,
-     "title": "[FEATURE]: Auto-sync projects in web UI from server",
-     "url": "https://github.com/anomalyco/opencode/issues/13626",
-     "upvotes": 31,
-     "comments": 21,
-     "created_at": "2026-02-14T18:31:20Z",
-     "labels": [
-      "type/feature"
-     ],
-     "fixes": []
     },
     {
      "number": 8689,
@@ -5388,36 +5376,6 @@
      "vendor_only": true
     },
     {
-     "number": 65419,
-     "title": "[FEATURE]: Built-in Antigravity provider over the `antigravity-acp` runtime",
-     "url": "https://github.com/anomalyco/opencode/issues/65419",
-     "upvotes": 28,
-     "comments": 4,
-     "created_at": "2026-11-21T16:03:48Z",
-     "labels": [
-      "type/feature",
-      "area/providers",
-      "version/v2"
-     ],
-     "fixes": [],
-     "vendor_only": true
-    },
-    {
-     "number": 72109,
-     "title": "desktop: permission prompt hides \"Allow once\" behind a dropdown, steering users toward \"Always allow\"",
-     "url": "https://github.com/anomalyco/opencode/issues/72109",
-     "upvotes": 27,
-     "comments": 20,
-     "created_at": "2026-12-17T10:46:53Z",
-     "labels": [
-      "type/feature",
-      "area/desktop",
-      "version/v2",
-      "platform/windows"
-     ],
-     "fixes": []
-    },
-    {
      "number": 64073,
      "title": "[FEATURE]:Restore Foreground Subagent Execution",
      "url": "https://github.com/anomalyco/opencode/issues/64073",
@@ -5430,6 +5388,35 @@
       "version/v2"
      ],
      "fixes": []
+    },
+    {
+     "number": 72109,
+     "title": "desktop: permission prompt hides \"Allow once\" behind a dropdown, steering users toward \"Always allow\"",
+     "url": "https://github.com/anomalyco/opencode/issues/72109",
+     "upvotes": 27,
+     "comments": 21,
+     "created_at": "2026-12-17T10:46:53Z",
+     "labels": [
+      "type/feature",
+      "area/desktop",
+      "version/v2",
+      "platform/windows"
+     ],
+     "fixes": [
+      {
+       "key": "Beaconfirewall/beacon",
+       "url": "https://github.com/Beaconfirewall/beacon",
+       "name": "beacon",
+       "description": "Offline AI firewall for AI agents and MCP. Blocks prompt injection and hidden instructions in tool outputs, emails, documents and MCP tool descriptions before the agent acts. Single Rust binary, 100% local, about 0.26 ms per check. Free for individual developers.",
+       "stars": 5,
+       "pushed_at": "2026-12-24T10:40:46Z",
+       "archived": false,
+       "by_author": true,
+       "comment_url": "https://github.com/anomalyco/opencode/issues/72109#issuecomment-8027767467",
+       "wide_promo": false,
+       "curated": false
+      }
+     ]
     },
     {
      "number": 39847,
@@ -5487,6 +5474,18 @@
      "created_at": "2026-01-10T11:42:40Z",
      "labels": [],
      "closed_at": "2026-11-20T07:36:18Z"
+    },
+    {
+     "number": 48882,
+     "title": "[FEATURE]: Restore the legacy UI with the persistent left sidebar as an option",
+     "url": "https://github.com/anomalyco/opencode/issues/48882",
+     "upvotes": 55,
+     "comments": 62,
+     "created_at": "2026-09-14T00:24:33Z",
+     "labels": [
+      "type/feature"
+     ],
+     "closed_at": "2026-12-24T10:07:46Z"
     },
     {
      "number": 10448,
@@ -6269,7 +6268,7 @@
      "title": "Option for 1-hour prompt cache TTL for Claude models (5-minute cache expires during normal interactive use)",
      "url": "https://github.com/github/copilot-cli/issues/5220",
      "upvotes": 30,
-     "comments": 5,
+     "comments": 6,
      "created_at": "2026-10-21T16:36:32Z",
      "labels": [
       "area:models"

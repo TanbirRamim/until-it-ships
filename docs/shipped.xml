@@ -5,7 +5,14 @@
 <link href="https://tanbirramim.github.io/until-it-ships/"/>
 <link rel="self" href="https://tanbirramim.github.io/until-it-ships/shipped.xml"/>
 <id>https://tanbirramim.github.io/until-it-ships/shipped.xml</id>
-<updated>2026-12-24T06:24:43Z</updated>
+<updated>2026-12-24T12:32:11Z</updated>
+<entry>
+<title>opencode: [FEATURE]: Restore the legacy UI with the persistent left sidebar as an option</title>
+<link href="https://github.com/anomalyco/opencode/issues/48882"/>
+<id>https://github.com/anomalyco/opencode/issues/48882</id>
+<updated>2026-12-24T10:07:46Z</updated>
+<summary>Closed as completed with 55 upvotes. Update opencode and remove any workaround you installed for it.</summary>
+</entry>
 <entry>
 <title>opencode: desktop/web: group sidebar sessions by project like Codex Projects view</title>
 <link href="https://github.com/anomalyco/opencode/issues/55446"/>
